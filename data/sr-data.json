@@ -19748,6 +19748,15 @@
       "date": "2026-11-29",
       "address": "4072 Penzance Place, Williamsburg, VA",
       "ts": "2026-11-29T20:06:48.264Z"
+    },
+    {
+      "leadId": "85500",
+      "repName": "Christian Brown",
+      "status": "RENTER",
+      "isCA": false,
+      "date": "2026-11-29",
+      "address": "4068 Penzance Place, Williamsburg, VA",
+      "ts": "2026-11-29T20:06:50.693Z"
     }
   ]
 }
