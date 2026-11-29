@@ -19712,6 +19712,15 @@
       "date": "2026-11-28",
       "address": "304 Shadow Walk, Falls Church, VA",
       "ts": "2026-11-28T20:24:33.435Z"
+    },
+    {
+      "leadId": "85485",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-11-28",
+      "address": "4049 Penzance Place, Williamsburg, VA",
+      "ts": "2026-11-29T20:06:36.028Z"
     }
   ]
 }
