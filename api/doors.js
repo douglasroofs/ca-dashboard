@@ -9,8 +9,8 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-11-28T14:23:27.313Z",
-    "total": 3725,
+    "updated": "2026-11-29T14:26:19.974Z",
+    "total": 3780,
     "reps": [
       {
         "rep": "Krysta Paulson",
@@ -19,7 +19,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Konnor Gubler",
-        "doors": 652,
+        "doors": 686,
         "team": "DC"
       },
       {
@@ -29,18 +29,18 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Mike Mccarthy",
-        "doors": 255,
+        "doors": 260,
         "team": "DC"
+      },
+      {
+        "rep": "Christian Brown",
+        "doors": 254,
+        "team": "RVA"
       },
       {
         "rep": "Adam Schall",
         "doors": 252,
         "team": "DC"
-      },
-      {
-        "rep": "Christian Brown",
-        "doors": 242,
-        "team": "RVA"
       },
       {
         "rep": "Doug Coffman",
@@ -74,7 +74,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Travis Kizzar",
-        "doors": 121,
+        "doors": 125,
         "team": "RVA"
       },
       {
