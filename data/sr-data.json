@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -19721,6 +19721,15 @@
       "date": "2026-11-28",
       "address": "4049 Penzance Place, Williamsburg, VA",
       "ts": "2026-11-29T20:06:36.028Z"
+    },
+    {
+      "leadId": "85493",
+      "repName": "Christian Brown",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-11-29",
+      "address": "8223 Bridlington Way, Williamsburg, VA",
+      "ts": "2026-11-29T20:06:39.359Z"
     }
   ]
 }
