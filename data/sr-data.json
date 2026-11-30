@@ -19865,6 +19865,15 @@
       "date": "2026-11-30",
       "address": "8718 Bretton Woods Dr, Manassas, VA",
       "ts": "2026-11-30T17:03:43.888Z"
+    },
+    {
+      "leadId": "85611",
+      "repName": "Michael McCarthy",
+      "status": "DRIVE-BY",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "10815 James Halley Dr, Fairfax, VA",
+      "ts": "2026-11-30T17:05:33.645Z"
     }
   ]
 }
