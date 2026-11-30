@@ -20288,6 +20288,15 @@
       "date": "2026-11-30",
       "address": "112 Farmington Ln, Sterling, VA",
       "ts": "2026-11-30T21:53:15.837Z"
+    },
+    {
+      "leadId": "85780",
+      "repName": "Michael McCarthy",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "317 W Rosemary Ln, Falls Church, VA",
+      "ts": "2026-11-30T22:52:57.650Z"
     }
   ]
 }
