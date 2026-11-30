@@ -19856,6 +19856,15 @@
       "date": "2026-11-30",
       "address": "8728 Bretton Woods Dr, Manassas, VA",
       "ts": "2026-11-30T17:01:05.834Z"
+    },
+    {
+      "leadId": "85609",
+      "repName": "David Kerns",
+      "status": "APPT. SCHEDULED",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "8718 Bretton Woods Dr, Manassas, VA",
+      "ts": "2026-11-30T17:03:43.888Z"
     }
   ]
 }
