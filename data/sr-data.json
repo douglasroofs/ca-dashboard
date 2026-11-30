@@ -20216,6 +20216,15 @@
       "date": "2026-11-30",
       "address": "5502 Greenshank Ct, Fairfax, VA",
       "ts": "2026-11-30T20:10:36.953Z"
+    },
+    {
+      "leadId": "85737",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "3215 Fair Woods Pkwy, Fairfax, VA",
+      "ts": "2026-11-30T20:30:32.517Z"
     }
   ]
 }
