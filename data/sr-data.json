@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -19757,6 +19757,15 @@
       "date": "2026-11-29",
       "address": "4068 Penzance Place, Williamsburg, VA",
       "ts": "2026-11-29T20:06:50.693Z"
+    },
+    {
+      "leadId": "85570",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "7241 Royal Fern Cir, Manassas, VA",
+      "ts": "2026-11-30T16:29:27.697Z"
     }
   ]
 }
