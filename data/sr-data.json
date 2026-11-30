@@ -20270,6 +20270,15 @@
       "date": "2026-11-30",
       "address": "7115 Terry Ln, Falls Church, VA",
       "ts": "2026-11-30T21:19:46.001Z"
+    },
+    {
+      "leadId": "85770",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "",
+      "ts": "2026-11-30T21:31:45.236Z"
     }
   ]
 }
