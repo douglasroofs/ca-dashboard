@@ -19973,6 +19973,15 @@
       "date": "2026-11-30",
       "address": "10600 Barn Swallow Ct, Fairfax, VA",
       "ts": "2026-11-30T18:22:52.952Z"
+    },
+    {
+      "leadId": "85630",
+      "repName": "Michael McCarthy",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "10608 Goldeneye Ln, Fairfax, VA",
+      "ts": "2026-11-30T18:25:34.126Z"
     }
   ]
 }
