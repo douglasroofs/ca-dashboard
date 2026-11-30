@@ -20279,6 +20279,15 @@
       "date": "2026-11-30",
       "address": "",
       "ts": "2026-11-30T21:31:45.236Z"
+    },
+    {
+      "leadId": "85779",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "112 Farmington Ln, Sterling, VA",
+      "ts": "2026-11-30T21:53:15.837Z"
     }
   ]
 }
