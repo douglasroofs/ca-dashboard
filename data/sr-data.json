@@ -19829,6 +19829,15 @@
       "date": "2026-11-30",
       "address": "",
       "ts": "2026-11-30T16:56:04.323Z"
+    },
+    {
+      "leadId": "85602",
+      "repName": "David Kerns",
+      "status": "APPT. SCHEDULED",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "",
+      "ts": "2026-11-30T16:56:38.736Z"
     }
   ]
 }
