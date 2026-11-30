@@ -20225,6 +20225,15 @@
       "date": "2026-11-30",
       "address": "3215 Fair Woods Pkwy, Fairfax, VA",
       "ts": "2026-11-30T20:30:32.517Z"
+    },
+    {
+      "leadId": "85742",
+      "repName": "David Kerns",
+      "status": "DRIVE-BY",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "",
+      "ts": "2026-11-30T20:39:55.710Z"
     }
   ]
 }
