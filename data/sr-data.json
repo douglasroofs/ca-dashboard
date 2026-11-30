@@ -19784,6 +19784,15 @@
       "date": "2026-11-30",
       "address": "5405 Water Crest Ct, Fairfax, VA",
       "ts": "2026-11-30T16:46:38.571Z"
+    },
+    {
+      "leadId": "85576",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "8721 Bretton Woods Dr, Manassas, VA",
+      "ts": "2026-11-30T16:47:03.638Z"
     }
   ]
 }
