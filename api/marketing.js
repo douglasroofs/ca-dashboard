@@ -89,6 +89,10 @@ const MARKETING_DIVISION = 7399;
 //   552-749-0839 "[LSA] Douglas Roofing - RVA" - spending all year (paid on a different card,
 //     Visa ..0076). Aug is negative: a credit larger than that month's charges.
 //   168-374-3174 "[LSA] Douglas PA" - $0, not listed.
+// 2026-11-30 re-read (Billing > Summary, November current-month Net cost, read ~10am ET):
+//   477 $10,242.17 (was $2,506.59 on 11-23), 819 $3,808.53 (was $712.21), 552 $1,361.96 (was $310.59).
+//   The 11-23 Nov figures were low - today's run rate (~$341/day NOVA, ~$127/day MD) matches Oct.
+//   Every closed month Mar-Oct re-checked and matches the rows below to the cent.
 // November is month-to-date as of the read (asOf). Re-read early December and drop the asOf.
 const LSA_ACCOUNTS = [
   { id: '477-447-4205', label: 'Google LSA - NOVA', office: 'dc' },
@@ -109,9 +113,9 @@ const SPEND = {
     '2026-08': { '477-447-4205': 13241.74, '819-103-9280': 3572.74, '552-749-0839': -60.86 },
     '2026-09': { '477-447-4205': 15781.82, '819-103-9280': 2769.83, '552-749-0839': 639.72 },
     '2026-10': { '477-447-4205': 7596.52, '819-103-9280': 3762.10, '552-749-0839': 475.81 },
-    '2026-11': { '477-447-4205': 2506.59, '819-103-9280': 712.21, '552-749-0839': 310.59 },
+    '2026-11': { '477-447-4205': 10242.17, '819-103-9280': 3808.53, '552-749-0839': 1361.96 },
   },
-  asOf: { '2026-11': '2026-11-22' },
+  asOf: { '2026-11': '2026-11-29' },
   // The NOVA account has no billing before March 2026; Jan/Feb NOVA LSA spend is unknown.
   missing: { '477-447-4205': ['2026-01', '2026-02'] },
 };
@@ -164,12 +168,15 @@ const FACEBOOK = {
   //            CBO Testing Campaign - Holiday Lights $39.51, all others $0.00 = $1,078.46. PARTIAL (asOf below).
   //            Region breakdown: every campaign delivers to DC / MD / VA metro - all Meta spend is DC office.
   //            Second ad account 2356347398190484 has no payment method and has never spent.
+  //   2026-11: Nov 1-29 2026, read 2026-11-30: PC | LEAD GENERATION | LOCAL AUDIENCE $978.20,
+  //            11/19/26 | CBO | Winter Check Up | 2 Video Ads $546.31, 2nd CBO Testing Campaign - Holiday Lights $130.18,
+  //            CBO Testing Campaign - Holiday Lights $39.51, all others $0.00 = $1,694.20. PARTIAL (asOf below).
   //   2026-02..07 (read 2026-11-23, Ads Manager, Jan 1-Jul 31 2026, Month breakdown): Ice Dams Feb $418.42;
   //            Alfred Duncan - Maryland Mar $983.49, May $981.00, Jun $1,068.91, Jul $1,104.14; every other
   //            campaign $0.00. July's old $186 was a floor read off Payment activity - replaced.
   byMonth: { '2026-02': 418.42, '2026-03': 983.49, '2026-05': 981.00, '2026-06': 1068.91, '2026-07': 1104.14,
-    '2026-08': 1102.93, '2026-09': 739.81, '2026-10': 875.58, '2026-11': 1078.46 },
-  asOf: { '2026-11': '2026-11-22' }, // same meaning as SPEND.asOf
+    '2026-08': 1102.93, '2026-09': 739.81, '2026-10': 875.58, '2026-11': 1694.20 },
+  asOf: { '2026-11': '2026-11-29' }, // same meaning as SPEND.asOf
   office: 'dc',
 };
 FACEBOOK.partialMonth = Object.keys(FACEBOOK.asOf).sort().pop() || null;
