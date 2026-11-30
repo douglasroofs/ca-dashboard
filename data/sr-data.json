@@ -19847,6 +19847,15 @@
       "date": "2026-11-30",
       "address": "10715 John Turley Pl, Fairfax, VA",
       "ts": "2026-11-30T16:56:48.700Z"
+    },
+    {
+      "leadId": "85604",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "8728 Bretton Woods Dr, Manassas, VA",
+      "ts": "2026-11-30T17:01:05.834Z"
     }
   ]
 }
