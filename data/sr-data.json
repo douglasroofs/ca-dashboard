@@ -19901,6 +19901,15 @@
       "date": "2026-11-30",
       "address": "8586 Fairfax St, Manassas, VA",
       "ts": "2026-11-30T17:25:59.222Z"
+    },
+    {
+      "leadId": "85615",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "8572 Fairfax St, Manassas, VA",
+      "ts": "2026-11-30T17:28:03.314Z"
     }
   ]
 }
