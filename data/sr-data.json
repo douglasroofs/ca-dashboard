@@ -19766,6 +19766,15 @@
       "date": "2026-11-30",
       "address": "7241 Royal Fern Cir, Manassas, VA",
       "ts": "2026-11-30T16:29:27.697Z"
+    },
+    {
+      "leadId": "85573",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "8717 Bretton Woods Dr, Manassas, VA",
+      "ts": "2026-11-30T16:44:58.130Z"
     }
   ]
 }
