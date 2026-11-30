@@ -20252,6 +20252,15 @@
       "date": "2026-11-30",
       "address": "7207 Timber Ln, Falls Church, VA",
       "ts": "2026-11-30T21:06:36.126Z"
+    },
+    {
+      "leadId": "85766",
+      "repName": "Michael McCarthy",
+      "status": "DRIVE-BY",
+      "isCA": false,
+      "date": "2026-11-30",
+      "address": "7115 Terry Ln, Falls Church, VA",
+      "ts": "2026-11-30T21:19:43.896Z"
     }
   ]
 }
