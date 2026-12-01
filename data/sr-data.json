@@ -20558,6 +20558,15 @@
       "date": "2026-12-01",
       "address": "6018 Wheaton Dr, Burke, VA",
       "ts": "2026-12-01T20:06:08.296Z"
+    },
+    {
+      "leadId": "85892",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-01",
+      "address": "111 Chickahominy Bluffs Road, Richmond, VA",
+      "ts": "2026-12-01T20:22:23.858Z"
     }
   ]
 }
