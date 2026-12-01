@@ -20324,6 +20324,15 @@
       "date": "2026-12-01",
       "address": "10916 Orchard St, Fairfax, VA",
       "ts": "2026-12-01T16:41:15.250Z"
+    },
+    {
+      "leadId": "85786",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-12-01",
+      "address": "10917 Orchard St, Fairfax, VA",
+      "ts": "2026-12-01T16:45:48.503Z"
     }
   ]
 }
