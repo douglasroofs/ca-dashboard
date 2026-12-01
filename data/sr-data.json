@@ -20585,6 +20585,15 @@
       "date": "2026-12-01",
       "address": "16765 Mill Station Way, Dumfries, VA",
       "ts": "2026-12-01T21:05:38.393Z"
+    },
+    {
+      "leadId": "85923",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-01",
+      "address": "16749 Mill Station Way, Dumfries, VA",
+      "ts": "2026-12-01T21:10:58.937Z"
     }
   ]
 }
