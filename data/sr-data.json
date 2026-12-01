@@ -20396,6 +20396,15 @@
       "date": "2026-12-01",
       "address": "5000 Langston Blvd, Arlington, VA",
       "ts": "2026-12-01T17:46:13.904Z"
+    },
+    {
+      "leadId": "85817",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-01",
+      "address": "",
+      "ts": "2026-12-01T18:01:09.509Z"
     }
   ]
 }
