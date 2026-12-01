@@ -20468,6 +20468,15 @@
       "date": "2026-12-01",
       "address": "8017 Gardenwood Terrace, Richmond, VA",
       "ts": "2026-12-01T19:50:28.945Z"
+    },
+    {
+      "leadId": "85852",
+      "repName": "Christian Brown",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-01",
+      "address": "8024 Gardenwood Terrace, Richmond, VA",
+      "ts": "2026-12-01T19:50:31.138Z"
     }
   ]
 }
