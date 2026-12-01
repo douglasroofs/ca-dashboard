@@ -20549,6 +20549,15 @@
       "date": "2026-12-01",
       "address": "2116 N Ohio St, Arlington, VA",
       "ts": "2026-12-01T20:05:53.605Z"
+    },
+    {
+      "leadId": "85871",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-01",
+      "address": "6018 Wheaton Dr, Burke, VA",
+      "ts": "2026-12-01T20:06:08.296Z"
     }
   ]
 }
