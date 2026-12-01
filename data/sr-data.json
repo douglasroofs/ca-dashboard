@@ -20405,6 +20405,15 @@
       "date": "2026-12-01",
       "address": "",
       "ts": "2026-12-01T18:01:09.509Z"
+    },
+    {
+      "leadId": "85819",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-01",
+      "address": "10919 Fairchester Dr, Fairfax, VA",
+      "ts": "2026-12-01T18:03:56.975Z"
     }
   ]
 }
