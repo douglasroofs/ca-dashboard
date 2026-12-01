@@ -20495,6 +20495,15 @@
       "date": "2026-12-01",
       "address": "8060 Shadowberry Place, Richmond, VA",
       "ts": "2026-12-01T19:50:45.155Z"
+    },
+    {
+      "leadId": "85856",
+      "repName": "Christian Brown",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-01",
+      "address": "7913 Moss Gate Terrace, Richmond, VA",
+      "ts": "2026-12-01T19:50:57.620Z"
     }
   ]
 }
