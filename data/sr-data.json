@@ -20567,6 +20567,15 @@
       "date": "2026-12-01",
       "address": "111 Chickahominy Bluffs Road, Richmond, VA",
       "ts": "2026-12-01T20:22:23.858Z"
+    },
+    {
+      "leadId": "85871",
+      "repName": "Michael McCarthy",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-01",
+      "address": "6018 Wheaton Dr, Burke, VA",
+      "ts": "2026-12-01T20:37:37.625Z"
     }
   ]
 }
