@@ -20720,6 +20720,15 @@
       "date": "2026-12-02",
       "address": "3828 Nightmuse Way, Glen Allen, VA",
       "ts": "2026-12-02T19:54:36.730Z"
+    },
+    {
+      "leadId": "86083",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-02",
+      "address": "10008 Wintercrest Drive, Ashland, VA",
+      "ts": "2026-12-02T20:59:25.462Z"
     }
   ]
 }
