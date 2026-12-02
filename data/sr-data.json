@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -20657,6 +20657,15 @@
       "date": "2026-12-01",
       "address": "7615 Tiverton Dr, Springfield, VA",
       "ts": "2026-12-02T15:15:23.328Z"
+    },
+    {
+      "leadId": "85979",
+      "repName": "David Kerns",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-02",
+      "address": "16765 Mill Station Way, Dumfries, VA",
+      "ts": "2026-12-02T15:15:32.638Z"
     }
   ]
 }
