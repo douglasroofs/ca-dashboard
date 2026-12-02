@@ -9,123 +9,58 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-11-30T17:10:29.928Z",
-    "total": 3903,
+    "updated": "2026-12-02T00:03:04.637Z",
+    "total": 200,
     "reps": [
       {
-        "rep": "Krysta Paulson",
-        "doors": 747,
-        "team": "DC"
-      },
-      {
-        "rep": "Konnor Gubler",
-        "doors": 746,
-        "team": "DC"
-      },
-      {
-        "rep": "Paolo Castillo",
-        "doors": 286,
+        "rep": "Doug Coffman",
+        "doors": 41,
         "team": "DC"
       },
       {
         "rep": "Adam Schall",
-        "doors": 274,
+        "doors": 32,
         "team": "DC"
       },
       {
-        "rep": "Mike Mccarthy",
-        "doors": 264,
+        "rep": "Konnor Gubler",
+        "doors": 27,
         "team": "DC"
       },
       {
-        "rep": "Christian Brown",
-        "doors": 262,
+        "rep": "Paolo Castillo",
+        "doors": 25,
+        "team": "DC"
+      },
+      {
+        "rep": "Diamond Beverly",
+        "doors": 25,
         "team": "RVA"
       },
       {
-        "rep": "Doug Coffman",
-        "doors": 199,
-        "team": "DC"
-      },
-      {
-        "rep": "Jason Cresswell",
-        "doors": 183,
-        "team": "DC"
-      },
-      {
-        "rep": "Lucas Morris",
-        "doors": 178,
-        "team": "DC"
-      },
-      {
-        "rep": "Harvey Shoemaker",
-        "doors": 164,
+        "rep": "Christian Brown",
+        "doors": 20,
         "team": "RVA"
       },
       {
         "rep": "David Kerns",
-        "doors": 149,
+        "doors": 20,
+        "team": "DC"
+      },
+      {
+        "rep": "Mike Mccarthy",
+        "doors": 6,
         "team": "DC"
       },
       {
         "rep": "Travis Kizzar",
-        "doors": 127,
+        "doors": 3,
         "team": "RVA"
-      },
-      {
-        "rep": "Diamond Beverly",
-        "doors": 127,
-        "team": "RVA"
-      },
-      {
-        "rep": "Mel Sneed",
-        "doors": 109,
-        "team": "DC"
-      },
-      {
-        "rep": "Brian Chandler",
-        "doors": 22,
-        "team": "RVA"
-      },
-      {
-        "rep": "Jack Obert",
-        "doors": 16,
-        "team": "DC"
-      },
-      {
-        "rep": "Marc Mitchell",
-        "doors": 11,
-        "team": "DC"
       },
       {
         "rep": "Andrew Funk",
-        "doors": 10,
+        "doors": 1,
         "team": "DC"
-      },
-      {
-        "rep": "Kevin Mahan",
-        "doors": 9,
-        "team": "DC"
-      },
-      {
-        "rep": "Kyle Higginbotham",
-        "doors": 8,
-        "team": "Office"
-      },
-      {
-        "rep": "Niyah Cousins",
-        "doors": 6,
-        "team": "RVA"
-      },
-      {
-        "rep": "Quincy Edwards",
-        "doors": 4,
-        "team": "RVA"
-      },
-      {
-        "rep": "Adam Mulvaney",
-        "doors": 2,
-        "team": "Office"
       }
     ],
     "allowedReps": [
@@ -158,7 +93,11 @@ const SNAPSHOTS = {
       "brian chandler",
       "niyah cousins",
       "quincy edwards",
-      "mel sneed"
+      "dalilah frost",
+      "jace manoguerra",
+      "james miles",
+      "brendon mccauley",
+      "carl searston"
     ],
     "roster": [
       "Kyle Higginbotham",
@@ -191,7 +130,11 @@ const SNAPSHOTS = {
       "Brian Chandler",
       "Niyah Cousins",
       "Quincy Edwards",
-      "Mel Sneed"
+      "Dalilah Frost",
+      "Jace Manoguerra",
+      "James Miles",
+      "Brendon Mccauley",
+      "Carl Searston"
     ]
   },
   "richmond": {
