@@ -20756,6 +20756,15 @@
       "date": "2026-12-02",
       "address": "7500 Overlook Pl, Annandale, VA",
       "ts": "2026-12-02T21:31:29.727Z"
+    },
+    {
+      "leadId": "86088",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-02",
+      "address": "10008 Wintercrest Drive, Ashland, VA",
+      "ts": "2026-12-02T22:04:33.253Z"
     }
   ]
 }
