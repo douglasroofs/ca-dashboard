@@ -20990,6 +20990,15 @@
       "date": "2026-12-03",
       "address": "12222 Blue Topaz Ln, Fairfax, VA",
       "ts": "2026-12-03T20:03:36.695Z"
+    },
+    {
+      "leadId": "86249",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "12420 Bunche Rd, Fairfax, VA",
+      "ts": "2026-12-03T20:16:44.058Z"
     }
   ]
 }
