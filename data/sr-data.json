@@ -21026,6 +21026,15 @@
       "date": "2026-12-03",
       "address": "12608 Harper Dr, Fairfax, VA",
       "ts": "2026-12-03T20:32:15.984Z"
+    },
+    {
+      "leadId": "86255",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "12608 Harper Dr, Fairfax, VA",
+      "ts": "2026-12-03T20:34:25.809Z"
     }
   ]
 }
