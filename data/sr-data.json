@@ -20783,6 +20783,15 @@
       "date": "2026-12-03",
       "address": "",
       "ts": "2026-12-03T17:08:22.763Z"
+    },
+    {
+      "leadId": "86132",
+      "repName": "Andrew Funk",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "11722 Larry Rd, Fairfax, VA",
+      "ts": "2026-12-03T17:14:02.941Z"
     }
   ]
 }
