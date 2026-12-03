@@ -9,23 +9,33 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-02T00:03:04.637Z",
-    "total": 200,
+    "updated": "2026-12-03T05:18:29.915Z",
+    "total": 310,
     "reps": [
       {
         "rep": "Doug Coffman",
-        "doors": 41,
-        "team": "DC"
-      },
-      {
-        "rep": "Adam Schall",
-        "doors": 32,
+        "doors": 60,
         "team": "DC"
       },
       {
         "rep": "Konnor Gubler",
-        "doors": 27,
+        "doors": 59,
         "team": "DC"
+      },
+      {
+        "rep": "Adam Schall",
+        "doors": 54,
+        "team": "DC"
+      },
+      {
+        "rep": "Diamond Beverly",
+        "doors": 33,
+        "team": "RVA"
+      },
+      {
+        "rep": "Christian Brown",
+        "doors": 26,
+        "team": "RVA"
       },
       {
         "rep": "Paolo Castillo",
@@ -33,32 +43,42 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
-        "rep": "Diamond Beverly",
-        "doors": 25,
-        "team": "RVA"
-      },
-      {
-        "rep": "Christian Brown",
-        "doors": 20,
-        "team": "RVA"
-      },
-      {
         "rep": "David Kerns",
-        "doors": 20,
+        "doors": 22,
         "team": "DC"
       },
       {
         "rep": "Mike Mccarthy",
-        "doors": 6,
+        "doors": 11,
+        "team": "DC"
+      },
+      {
+        "rep": "Jason Cresswell",
+        "doors": 7,
         "team": "DC"
       },
       {
         "rep": "Travis Kizzar",
-        "doors": 3,
+        "doors": 5,
+        "team": "RVA"
+      },
+      {
+        "rep": "Adam Mulvaney",
+        "doors": 4,
+        "team": "Office"
+      },
+      {
+        "rep": "Jace Manoguerra",
+        "doors": 2,
         "team": "RVA"
       },
       {
         "rep": "Andrew Funk",
+        "doors": 1,
+        "team": "DC"
+      },
+      {
+        "rep": "Lucas Morris",
         "doors": 1,
         "team": "DC"
       }
