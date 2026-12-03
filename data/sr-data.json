@@ -20792,6 +20792,15 @@
       "date": "2026-12-03",
       "address": "11722 Larry Rd, Fairfax, VA",
       "ts": "2026-12-03T17:14:02.941Z"
+    },
+    {
+      "leadId": "86133",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-03",
+      "address": "11722 Larry Rd, Fairfax, VA",
+      "ts": "2026-12-03T17:15:06.453Z"
     }
   ]
 }
