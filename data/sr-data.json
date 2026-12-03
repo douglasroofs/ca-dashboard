@@ -20819,6 +20819,15 @@
       "date": "2026-12-03",
       "address": "1419 N Nicholas St, Arlington, VA",
       "ts": "2026-12-03T17:49:44.829Z"
+    },
+    {
+      "leadId": "86083",
+      "repName": "Christian Brown",
+      "status": "ICA",
+      "isCA": true,
+      "date": "2026-12-03",
+      "address": "10008 Wintercrest Drive, Ashland, VA",
+      "ts": "2026-12-03T17:50:04.842Z"
     }
   ]
 }
