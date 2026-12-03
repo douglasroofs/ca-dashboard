@@ -20954,6 +20954,15 @@
       "date": "2026-12-03",
       "address": "1121 N Ohio St, Arlington, VA",
       "ts": "2026-12-03T19:15:23.554Z"
+    },
+    {
+      "leadId": "86234",
+      "repName": "David Kerns",
+      "status": "RENTER",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "8192 Falls Grove Dr, Manassas, VA",
+      "ts": "2026-12-03T19:42:10.925Z"
     }
   ]
 }
