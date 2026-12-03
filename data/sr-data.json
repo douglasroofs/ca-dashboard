@@ -1,5 +1,5 @@
 {
-  "updated": "2025-11-11",
+  "updated": "2026-12-03",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -20837,6 +20837,15 @@
       "date": "2026-12-03",
       "address": "10122 Cheswick Ct, Manassas, VA",
       "ts": "2026-12-03T17:55:27.483Z"
+    },
+    {
+      "leadId": "86167",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "10120 Trinity Ln, Manassas, VA",
+      "ts": "2026-12-03T17:59:05.355Z"
     }
   ]
 }
