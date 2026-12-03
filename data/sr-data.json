@@ -20963,6 +20963,15 @@
       "date": "2026-12-03",
       "address": "8192 Falls Grove Dr, Manassas, VA",
       "ts": "2026-12-03T19:42:10.925Z"
+    },
+    {
+      "leadId": "86238",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "4805 Briggs Rd, Fairfax, VA",
+      "ts": "2026-12-03T19:43:56.183Z"
     }
   ]
 }
