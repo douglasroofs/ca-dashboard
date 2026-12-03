@@ -21080,6 +21080,15 @@
       "date": "2026-12-03",
       "address": "6319 Prince Way, Centreville, VA",
       "ts": "2026-12-03T21:19:50.077Z"
+    },
+    {
+      "leadId": "86278",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "6315 Prince Way, Centreville, VA",
+      "ts": "2026-12-03T21:22:22.763Z"
     }
   ]
 }
