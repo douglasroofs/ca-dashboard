@@ -20972,6 +20972,15 @@
       "date": "2026-12-03",
       "address": "4805 Briggs Rd, Fairfax, VA",
       "ts": "2026-12-03T19:43:56.183Z"
+    },
+    {
+      "leadId": "86239",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "4727 Briggs Rd, Fairfax, VA",
+      "ts": "2026-12-03T19:46:05.481Z"
     }
   ]
 }
