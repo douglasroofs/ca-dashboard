@@ -20873,6 +20873,15 @@
       "date": "2026-12-03",
       "address": "985 Patrick Henry Dr, Arlington, VA",
       "ts": "2026-12-03T18:16:45.601Z"
+    },
+    {
+      "leadId": "86193",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "6118 11th St N, Arlington, VA",
+      "ts": "2026-12-03T18:17:07.643Z"
     }
   ]
 }
