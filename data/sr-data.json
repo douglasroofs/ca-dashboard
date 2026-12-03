@@ -21017,6 +21017,15 @@
       "date": "2026-12-03",
       "address": "12533 Bunche Rd, Fairfax, VA",
       "ts": "2026-12-03T20:22:30.621Z"
+    },
+    {
+      "leadId": "86253",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-03",
+      "address": "12608 Harper Dr, Fairfax, VA",
+      "ts": "2026-12-03T20:32:15.984Z"
     }
   ]
 }
