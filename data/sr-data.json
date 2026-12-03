@@ -20891,6 +20891,15 @@
       "date": "2026-12-03",
       "address": "9425 Clover Hill Rd, Manassas, VA",
       "ts": "2026-12-03T18:23:35.561Z"
+    },
+    {
+      "leadId": "86203",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-03",
+      "address": "4726 Briggs Rd, Fairfax, VA",
+      "ts": "2026-12-03T18:24:34.000Z"
     }
   ]
 }
