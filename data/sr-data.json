@@ -21242,6 +21242,15 @@
       "date": "2026-12-04",
       "address": "26082 Sarazen Dr, Chantilly, VA",
       "ts": "2026-12-04T17:53:02.290Z"
+    },
+    {
+      "leadId": "86334",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-04",
+      "address": "1419 N Nicholas St, Arlington, VA",
+      "ts": "2026-12-04T20:17:25.902Z"
     }
   ]
 }
