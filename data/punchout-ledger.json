@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-03T05:18:37.229Z",
+  "updated": "2026-12-04T06:09:03.244Z",
   "customers": {
     "5886795": {
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Ashley Slifka",
       "rep": "Mike Mendez",
       "crew": "Trendy Build (Walter Diaz), A&J remodeling (Santos Siding)",
@@ -13,7 +13,7 @@
     },
     "6477299": {
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Rita Smith",
       "rep": "Jack Obert",
       "pm": null,
@@ -24,7 +24,7 @@
     },
     "7033328": {
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Hsieh Lewis",
       "rep": "Kevin Mahan",
       "pm": "Haley Barry",
@@ -35,7 +35,7 @@
     },
     "7761033": {
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Denise Ross",
       "rep": "George Bechara",
       "pm": null,
@@ -46,7 +46,7 @@
     },
     "7857752": {
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Bill Watts",
       "rep": "Isabelle Price",
       "crew": "Trendy Build (Walter Diaz)",
@@ -56,7 +56,7 @@
     },
     "8489136": {
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "BEAUX GONZALES",
       "rep": "Jack Obert",
       "crew": "Trendy Build (Walter Diaz)",
@@ -66,7 +66,7 @@
     },
     "8722109": {
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Ismaheel Ajibola",
       "rep": "Alfred Duncan",
       "crew": "Trendy Build (Walter Diaz)",
@@ -76,7 +76,7 @@
     },
     "8764657": {
       "first_seen": "2026-09-09",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Linda Halim",
       "rep": "Steven Arevalo",
       "pm": "Paul Brost",
@@ -87,7 +87,7 @@
     },
     "8804747": {
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Mike Golliker",
       "rep": "Andrew Prickel",
       "crew": "Pablo Remodeling Services (Fernando Perez), Amilicar",
@@ -95,9 +95,19 @@
       "number": "2607-8804747-01",
       "source": "flag"
     },
+    "8920481": {
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-04",
+      "customer": "Sandra Lind",
+      "rep": "Michael McCarthy",
+      "crew": "Pablo Remodeling Services (Fernando Perez), Pro Gutters LLC (Erik Cruz)",
+      "company_crew": "Doug Rimel",
+      "number": "2608-8920481-01",
+      "source": "stage"
+    },
     "9143301": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "customer": "Sari Diller",
       "rep": "Andrew Prickel",
       "crew": "Pablo Remodeling Services (Fernando Perez)",
