@@ -21251,6 +21251,15 @@
       "date": "2026-12-04",
       "address": "1419 N Nicholas St, Arlington, VA",
       "ts": "2026-12-04T20:17:25.902Z"
+    },
+    {
+      "leadId": "86334",
+      "repName": "Michael McCarthy",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-04",
+      "address": "1419 N Nicholas St, Arlington, VA",
+      "ts": "2026-12-04T20:43:36.569Z"
     }
   ]
 }
