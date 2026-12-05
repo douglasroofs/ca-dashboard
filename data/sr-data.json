@@ -21422,6 +21422,15 @@
       "date": "2026-12-05",
       "address": "10251 Still Creek Lane, Mechanicsville, VA",
       "ts": "2026-12-05T21:25:09.526Z"
+    },
+    {
+      "leadId": "86904",
+      "repName": "Christian Brown",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-05",
+      "address": "10144 Stags Leap Drive, Mechanicsville, VA",
+      "ts": "2026-12-05T21:25:50.229Z"
     }
   ]
 }
