@@ -9,23 +9,28 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-04T06:08:57.574Z",
-    "total": 517,
+    "updated": "2026-12-05T14:33:15.354Z",
+    "total": 636,
     "reps": [
       {
-        "rep": "Doug Coffman",
-        "doors": 81,
-        "team": "DC"
-      },
-      {
-        "rep": "Adam Schall",
-        "doors": 77,
-        "team": "DC"
-      },
-      {
         "rep": "Konnor Gubler",
-        "doors": 77,
+        "doors": 119,
         "team": "DC"
+      },
+      {
+        "rep": "Doug Coffman",
+        "doors": 100,
+        "team": "DC"
+      },
+      {
+        "rep": "Paolo Castillo",
+        "doors": 67,
+        "team": "DC"
+      },
+      {
+        "rep": "Brendon Mccauley",
+        "doors": 64,
+        "team": "RVA"
       },
       {
         "rep": "David Kerns",
@@ -38,34 +43,34 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
-        "rep": "Paolo Castillo",
-        "doors": 46,
-        "team": "DC"
-      },
-      {
         "rep": "Christian Brown",
         "doors": 38,
         "team": "RVA"
       },
       {
-        "rep": "Diamond Beverly",
-        "doors": 33,
-        "team": "RVA"
-      },
-      {
-        "rep": "Mike Mccarthy",
-        "doors": 22,
+        "rep": "Jason Cresswell",
+        "doors": 38,
         "team": "DC"
       },
       {
-        "rep": "Jason Cresswell",
-        "doors": 14,
+        "rep": "Jace Manoguerra",
+        "doors": 34,
+        "team": "other"
+      },
+      {
+        "rep": "Mike Mccarthy",
+        "doors": 28,
         "team": "DC"
       },
       {
         "rep": "Lucas Morris",
-        "doors": 10,
+        "doors": 25,
         "team": "DC"
+      },
+      {
+        "rep": "James Miles",
+        "doors": 7,
+        "team": "RVA"
       },
       {
         "rep": "Travis Kizzar",
@@ -74,23 +79,13 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Andrew Funk",
-        "doors": 4,
+        "doors": 5,
         "team": "DC"
       },
       {
         "rep": "Adam Mulvaney",
-        "doors": 4,
+        "doors": 5,
         "team": "Office"
-      },
-      {
-        "rep": "Jace Manoguerra",
-        "doors": 4,
-        "team": "other"
-      },
-      {
-        "rep": "Brendon Mccauley",
-        "doors": 1,
-        "team": "RVA"
       }
     ],
     "allowedReps": [
@@ -118,10 +113,7 @@ const SNAPSHOTS = {
       "brett jenkins",
       "konnor gubler",
       "krysta paulson",
-      "adam schall",
-      "diamond beverly",
       "brian chandler",
-      "niyah cousins",
       "quincy edwards",
       "jace manoguerra",
       "james miles",
@@ -153,10 +145,7 @@ const SNAPSHOTS = {
       "Brett Jenkins",
       "Konnor Gubler",
       "Krysta Paulson",
-      "Adam Schall",
-      "Diamond Beverly",
       "Brian Chandler",
-      "Niyah Cousins",
       "Quincy Edwards",
       "Jace Manoguerra",
       "James Miles",
