@@ -21404,6 +21404,15 @@
       "date": "2026-12-05",
       "address": "10251 Still Creek Ln, Mechanicsville, VA",
       "ts": "2026-12-05T19:59:56.026Z"
+    },
+    {
+      "leadId": "86902",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-05",
+      "address": "5350 Fillmore Ave, Alexandria, VA",
+      "ts": "2026-12-05T20:46:18.824Z"
     }
   ]
 }
