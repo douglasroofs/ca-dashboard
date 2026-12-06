@@ -9,32 +9,52 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-05T14:33:15.354Z",
-    "total": 636,
+    "updated": "2026-12-06T14:34:27.076Z",
+    "total": 962,
     "reps": [
       {
-        "rep": "Konnor Gubler",
-        "doors": 119,
-        "team": "DC"
-      },
-      {
         "rep": "Doug Coffman",
-        "doors": 100,
+        "doors": 149,
         "team": "DC"
       },
       {
-        "rep": "Paolo Castillo",
-        "doors": 67,
+        "rep": "Konnor Gubler",
+        "doors": 124,
         "team": "DC"
       },
       {
         "rep": "Brendon Mccauley",
-        "doors": 64,
+        "doors": 123,
         "team": "RVA"
+      },
+      {
+        "rep": "Jace Manoguerra",
+        "doors": 111,
+        "team": "other"
+      },
+      {
+        "rep": "Paolo Castillo",
+        "doors": 92,
+        "team": "DC"
+      },
+      {
+        "rep": "Lucas Morris",
+        "doors": 62,
+        "team": "DC"
       },
       {
         "rep": "David Kerns",
         "doors": 51,
+        "team": "DC"
+      },
+      {
+        "rep": "Christian Brown",
+        "doors": 50,
+        "team": "RVA"
+      },
+      {
+        "rep": "Jason Cresswell",
+        "doors": 50,
         "team": "DC"
       },
       {
@@ -43,43 +63,23 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
-        "rep": "Christian Brown",
-        "doors": 38,
+        "rep": "James Miles",
+        "doors": 45,
         "team": "RVA"
       },
       {
-        "rep": "Jason Cresswell",
+        "rep": "Mike Mccarthy",
         "doors": 38,
         "team": "DC"
       },
       {
-        "rep": "Jace Manoguerra",
-        "doors": 34,
-        "team": "other"
-      },
-      {
-        "rep": "Mike Mccarthy",
-        "doors": 28,
-        "team": "DC"
-      },
-      {
-        "rep": "Lucas Morris",
-        "doors": 25,
-        "team": "DC"
-      },
-      {
-        "rep": "James Miles",
+        "rep": "Travis Kizzar",
         "doors": 7,
         "team": "RVA"
       },
       {
-        "rep": "Travis Kizzar",
-        "doors": 6,
-        "team": "RVA"
-      },
-      {
         "rep": "Andrew Funk",
-        "doors": 5,
+        "doors": 6,
         "team": "DC"
       },
       {
