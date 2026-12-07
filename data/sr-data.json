@@ -21683,6 +21683,15 @@
       "date": "2026-12-07",
       "address": "7801 Winnsboro Dr, Fort Washington, MD",
       "ts": "2026-12-07T20:49:36.458Z"
+    },
+    {
+      "leadId": "87413",
+      "repName": "Christian Brown",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-07",
+      "address": "8004 Cobblewood Terrace, Richmond, VA",
+      "ts": "2026-12-07T20:55:59.462Z"
     }
   ]
 }
