@@ -21629,6 +21629,15 @@
       "date": "2026-12-07",
       "address": "12805 Hogans Alley, Chester, VA",
       "ts": "2026-12-07T20:29:54.614Z"
+    },
+    {
+      "leadId": "87398",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-07",
+      "address": "12900 Hogans Alley, Chester, VA",
+      "ts": "2026-12-07T20:37:55.793Z"
     }
   ]
 }
