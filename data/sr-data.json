@@ -21458,6 +21458,15 @@
       "date": "2026-12-07",
       "address": "10860 Hunter Gate Way, Reston, VA",
       "ts": "2026-12-07T17:35:53.398Z"
+    },
+    {
+      "leadId": "87227",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-07",
+      "address": "13627 Dornock Ct, Herndon, VA",
+      "ts": "2026-12-07T18:19:06.359Z"
     }
   ]
 }
