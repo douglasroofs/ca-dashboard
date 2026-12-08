@@ -93,7 +93,7 @@ const MARKETING_DIVISION = 7399;
 //   477 $10,242.17 (was $2,506.59 on 11-23), 819 $3,808.53 (was $712.21), 552 $1,361.96 (was $310.59).
 //   The 11-23 Nov figures were low - today's run rate (~$341/day NOVA, ~$127/day MD) matches Oct.
 //   Every closed month Mar-Oct re-checked and matches the rows below to the cent.
-// November is month-to-date as of the read (asOf). Re-read early December and drop the asOf.
+// November finalised 2026-12-08. December is month-to-date as of the read (asOf). Re-read early January and drop the asOf.
 const LSA_ACCOUNTS = [
   { id: '477-447-4205', label: 'Google LSA - NOVA', office: 'dc' },
   { id: '819-103-9280', label: 'Google LSA - MD', office: 'dc' },
@@ -113,9 +113,11 @@ const SPEND = {
     '2026-08': { '477-447-4205': 13241.74, '819-103-9280': 3572.74, '552-749-0839': -60.86 },
     '2026-09': { '477-447-4205': 15781.82, '819-103-9280': 2769.83, '552-749-0839': 639.72 },
     '2026-10': { '477-447-4205': 7596.52, '819-103-9280': 3762.10, '552-749-0839': 475.81 },
-    '2026-11': { '477-447-4205': 10242.17, '819-103-9280': 3808.53, '552-749-0839': 1361.96 },
+    '2026-11': { '477-447-4205': 12716.47, '819-103-9280': 3808.53, '552-749-0839': 1741.84 }, // FINAL, read 2026-12-08
+    '2026-12': { '477-447-4205': 5239.81, '819-103-9280': 1968.54, '552-749-0839': 1222.53 }, // month to date, read 2026-12-08
   },
-  asOf: { '2026-11': '2026-11-29' },
+  // 168-374-3174 PA re-checked 2026-12-08: $0.00 balance, last charge Sep 2025.
+  asOf: { '2026-12': '2026-12-07' },
   // The NOVA account has no billing before March 2026; Jan/Feb NOVA LSA spend is unknown.
   missing: { '477-447-4205': ['2026-01', '2026-02'] },
 };
@@ -189,6 +191,7 @@ const AGENCY = [
   // the retainer against six months that never paid it - about $28,500 of
   // marketing cost the company never actually spent.
   { from: '2026-07', monthly: 4750, note: 'Phlash retainer, started July 2026' },
+  { from: '2027-01', monthly: 0, note: 'Phlash ends 2026-12-23; no agency retainer from January 2027' },
 ];
 
 const MONTH_RE = /^\d{4}-\d{2}$/;

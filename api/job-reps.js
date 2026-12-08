@@ -7,19 +7,19 @@
 //
 // 2026-09-21: also hosts the PUNCH OUT board (Vercel Hobby caps api/ at 12 functions,
 // so this lives here instead of its own file).
-//   GET /api/job-reps?punchout=1            -> every open Herndon customer that is punched out: the
+//   GET /api/job-reps?punchout=1            -> two stage buckets, one row per job, age + bucket
+//                                              0-3 / 4-7 / 8-14 / 15+ days:
+//                                                punchout = jobs in the Punch Out stage (active jobs)
+//                                                warranty = jobs in the Warranty stage (old call backs)
 //                                              (crew = Labor/Sub(s); company_crew = Company Crew job field)
-//                                              PUNCH OUT customer flag and/or a job in the Punch Out
-//                                              stage, merged per customer, with age + bucket
-//                                              0-3 / 4-7 / 8-14 / 15+ days
-//   GET /api/job-reps?punchout=1&probe=<job number> -> that job's customer flags / stage (shape check)
+//                                              2026-12-08: the PUNCH OUT customer flag is no longer used (Kyle).
+//   GET /api/job-reps?punchout=1&probe=<job number> -> that job's stage (shape check)
 //   GET /api/job-reps?punchout=1&probe=1&paths=/x,/y -> raw Leap GETs for exploration
 //   POST /api/job-reps?punchout=1&backfill=1 -> CA contingency-date backfill (see backfill() below)
 //   POST /api/job-reps?leapwh=1  -> Leap webhook receiver, listen-only (Leap sends no document events; unregistered)
 //   GET  /api/job-reps?cacheck=1[&write=1] -> fill CA Signed Date from accepted CA documents (see caCheck() below)
-// Age = earliest of the Punch Out stage entry date (stage_last_modified) or the night
-// scripts/refresh-punchout.js first saw the customer flagged (data/punchout-ledger.json).
-// Leap does not stamp when a flag was added.
+// Age = days since the job entered its stage (stage_last_modified). data/punchout-ledger.json
+// (scripts/refresh-punchout.js, nightly) remembers each job so it can log how long it took to clear.
 
 const V1 = 'https://jobprogress.com/api/public/api/v1';
 const CLIENT_ID = process.env.JP_CLIENT_ID || '12345';
@@ -85,16 +85,19 @@ function salesmanOf(job) {
 
 
 // ── PUNCH OUT board ─────────────────────────────────────────────────────────
-// Two sources, merged per customer (a punch-out is really a customer-level thing):
-//   A) customers carrying the PUNCH OUT *customer* flag (id 32538)  -> /customers?flag_ids[]=
-//   B) jobs sitting in the "Punch Out" stage (code 1769622271876028355) -> /jobs?stages[]=
-// Leap stamps a stage change (stage_last_modified) but never says WHEN a flag was applied, so a
-// flag-only customer's age comes from data/punchout-ledger.json: scripts/refresh-punchout.js runs
-// nightly in the Refresh SR snapshots Action and records the first night each customer was seen.
-let LEDGER = { updated: null, customers: {}, resolved: [] };
+// Stage-based since 2026-12-08 (Kyle: "we have shifted the way we track those now"):
+//   punchout = jobs in the "Punch Out" stage   (code 1769622271876028355) - active jobs
+//   warranty = jobs in the "Warranty" stage    (code 17867183351432334123) - old call backs
+// ("Warranty Filed" and "Warranty CLOSED" are separate stages and are not on the board.)
+// One row per job, aged from stage_last_modified. data/punchout-ledger.json (scripts/refresh-punchout.js,
+// nightly) remembers open jobs so a job that leaves its stage is logged with its days-to-clear.
+let LEDGER = { updated: null, jobs: {}, resolved: [] };
 try { LEDGER = require('../data/punchout-ledger.json'); } catch (e) { /* first deploy: no ledger yet */ }
-const FLAG_ID = process.env.PUNCHOUT_FLAG_ID || '32538';
-const STAGE_CODE = process.env.PUNCHOUT_STAGE_CODE || '1769622271876028355';
+const BOARD_STAGES = [
+  { key: 'punchout', name: 'Punch Out', code: process.env.PUNCHOUT_STAGE_CODE || '1769622271876028355', what: 'Active jobs' },
+  { key: 'warranty', name: 'Warranty', code: process.env.WARRANTY_STAGE_CODE || '17867183351432334123', what: 'Old call backs' },
+];
+const STAGE_CODE = BOARD_STAGES[0].code;
 const FLAG_RE = /punch\s*out/i;
 // In-house company crew shown on the board. Override with PUNCHOUT_COMPANY_CREW="Doug Rimel,Nick Seward,Mike Mendez".
 const COMPANY_CREW = (process.env.PUNCHOUT_COMPANY_CREW || 'Doug Rimel,Nick Seward,Mike Mendez').split(',').map((x) => x.trim()).filter(Boolean).map((x) => new RegExp('^' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+') + '$', 'i'));
@@ -591,74 +594,43 @@ async function punchout(req, res, url) {
     const extra = (url.searchParams.get('paths') || '').split(',').map((x) => x.trim()).filter((x) => /^\/[a-z0-9_\/-]+(\?[a-z0-9_=&\[\]%.-]+)?$/i.test(x));
     for (const p of extra) out[p] = await tryGet(token, p);
     if (probe !== '1') {
-      const j = await tryGet(token, `/jobs?job_number=${encodeURIComponent(probe)}&limit=1&includes[]=customer&includes[]=customer.flags&includes[]=estimators`);
+      const j = await tryGet(token, `/jobs?job_number=${encodeURIComponent(probe)}&limit=1&includes[]=customer&includes[]=estimators`);
       const job = (j.json && j.json.data || [])[0] || null;
-      out.job = job ? { id: job.id, number: job.number, customer_flags: (unwrap(job.customer) || {}).flags, current_stage: job.current_stage, stage_last_modified: job.stage_last_modified, keys: Object.keys(job) } : j;
+      out.job = job ? { id: job.id, number: job.number, current_stage: job.current_stage, stage_last_modified: job.stage_last_modified, keys: Object.keys(job) } : j;
     }
     return res.status(200).json(out);
   }
 
-  const CUST_INC = ['jobs', 'jobs.sub_contractors', 'jobs.reps', 'rep', 'address', 'flags'].map((x) => `includes[]=${x}`).join('&');
-  const JOB_INC = ['customer', 'customer.rep', 'customer.flags', 'estimators', 'sub_contractors', 'reps', 'address', 'division'].map((x) => `includes[]=${x}`).join('&');
+  const JOB_INC = ['customer', 'customer.rep', 'estimators', 'sub_contractors', 'reps', 'address', 'division'].map((x) => `includes[]=${x}`).join('&');
+  const ledgerJobs = LEDGER.jobs || {};
+  const sections = {};
   // Sequential on purpose: two concurrent calls on one Leap token have produced 409s.
-  const flagged = await leapAll(token, `/customers?flag_ids[]=${FLAG_ID}&limit=100&${CUST_INC}`);
-  const staged = await leapAll(token, `/jobs?stages[]=${STAGE_CODE}&limit=100&with_archived=0&${JOB_INC}`);
-
-  // Merge per customer.
-  const byCust = new Map();
-  const get = (cid, c) => {
-    if (!byCust.has(cid)) byCust.set(cid, { customer_id: cid, customer: custName(c), rep: clean(nameOf(unwrap((unwrap(c) || {}).rep))) || 'Unassigned', address: addrOf((unwrap(c) || {}).address), flagged: false, in_stage: false, jobs: new Map() });
-    return byCust.get(cid);
-  };
-  flagged.forEach((c) => {
-    const row = get(c.id, c); row.flagged = true;
-    listOf(c.jobs).forEach((j) => { if (!j.archived) row.jobs.set(j.id, jobRow(j)); });
-  });
-  staged.forEach((j) => {
-    const c = unwrap(j.customer) || {}; const cid = j.customer_id || c.id;
-    const row = get(cid, c);
-    const jr = jobRow(j); jr.in_stage = true;
-    if (!row.address) row.address = addrOf(j.address);
-    const prev = row.jobs.get(j.id); row.jobs.set(j.id, Object.assign(prev || {}, jr));
-    if ((unwrap(c.flags) || []).some((f) => FLAG_RE.test(String(f.title || f.name || '')))) row.flagged = true;
-  });
-
-  const rows = [];
-  byCust.forEach((row) => {
-    const jobs = [...row.jobs.values()].sort((a, b) => (b.in_stage - a.in_stage) || String(b.updated_at || '').localeCompare(String(a.updated_at || '')));
-    row.in_stage = jobs.some((j) => j.in_stage);
-    // Earliest evidence of the punch-out: stage entry date, else the night the ledger first saw the customer.
-    const dates = [];
-    jobs.forEach((j) => { if (j.in_stage && j.stage_date) dates.push({ date: j.stage_date, source: 'stage' }); });
-    const led = LEDGER.customers && LEDGER.customers[String(row.customer_id)];
-    if (led && led.first_seen) dates.push({ date: led.first_seen, source: 'ledger' });
-    dates.sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
-    const since = dates[0] || null;
-    const days = since ? ageDays(since.date) : null;
-    const primary = jobs[0] || {};
-    rows.push({
-      customer_id: row.customer_id, customer: row.customer, rep: row.rep, address: row.address,
-      source: row.flagged && row.in_stage ? 'both' : (row.flagged ? 'flag' : 'stage'),
-      pm: jobs.map((j) => j.pm).filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ') || null,
-      crew: uniqList(jobs.map((j) => j.crew)), company_crew: uniqList(jobs.map((j) => j.company_crew)),
-      number: primary.number || null, stage: primary.stage || null, stage_date: primary.stage_date || null, division: primary.division || null,
-      jobs: jobs.map((j) => ({ id: j.id, number: j.number, name: j.name, stage: j.stage, stage_date: j.stage_date, in_stage: j.in_stage, pm: j.pm, crew: j.crew, company_crew: j.company_crew })),
-      since: since ? since.date : null, since_source: since ? since.source : null, first_seen: led ? led.first_seen : null,
-      days, bucket: bucketOf(days),
-      leap_url: `https://jobprogress.com/app/#/customer-jobs/${row.customer_id}${primary.id ? `/job/${primary.id}/overview` : ''}`,
-    });
-  });
-  rows.sort((a, b) => (b.days == null ? -1 : b.days) - (a.days == null ? -1 : a.days));
-  const buckets = { '0-3': 0, '4-7': 0, '8-14': 0, '15+': 0, unknown: 0 };
-  rows.forEach((r) => { buckets[r.bucket] = (buckets[r.bucket] || 0) + 1; });
+  for (const st of BOARD_STAGES) {
+    const jobs = await leapAll(token, `/jobs?stages[]=${st.code}&limit=100&with_archived=0&${JOB_INC}`);
+    const rows = jobs.map((j) => {
+      const c = unwrap(j.customer) || {}; const jr = jobRow(j);
+      const days = ageDays(jr.stage_date);
+      const led = ledgerJobs[String(j.id)];
+      return {
+        job_id: j.id, number: j.number, name: jr.name, customer_id: j.customer_id || c.id, customer: custName(c),
+        rep: clean(nameOf(unwrap(c.rep))) || 'Unassigned', address: addrOf(j.address) || addrOf(c.address),
+        division: jr.division, stage: jr.stage, since: jr.stage_date ? String(jr.stage_date).slice(0, 10) : null,
+        days, bucket: bucketOf(days), pm: jr.pm, crew: jr.crew, company_crew: jr.company_crew,
+        first_seen: led ? led.first_seen : null,
+        leap_url: `https://jobprogress.com/app/#/customer-jobs/${j.customer_id || c.id}/job/${j.id}/overview`,
+      };
+    }).sort((a, b) => (b.days == null ? -1 : b.days) - (a.days == null ? -1 : a.days));
+    const buckets = { '0-3': 0, '4-7': 0, '8-14': 0, '15+': 0, unknown: 0 };
+    rows.forEach((r) => { buckets[r.bucket] = (buckets[r.bucket] || 0) + 1; });
+    sections[st.key] = { name: st.name, code: st.code, what: st.what, open: rows.length, buckets, rows };
+  }
   // Cached at Vercel's edge (2026-11-10): served instantly for 5 min, then the stale copy is served while a
   // fresh one is fetched in the background. The Refresh buttons add ?fresh=<time> to force a live pull, and
   // .github/workflows/warm-cache.yml re-pulls every page's URLs during business hours.
   res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=300, stale-while-revalidate=86400');
   res.status(200).json({
-    updated: new Date().toISOString(), office: 'herndon', flag: { id: FLAG_ID, title: 'PUNCH OUT', for: 'customer' }, stage: { code: STAGE_CODE, name: 'Punch Out' },
-    counts: { flagged: flagged.length, in_stage: staged.length, open: rows.length }, open: rows.length, buckets,
-    ledger_updated: LEDGER.updated || null, resolved: (LEDGER.resolved || []).slice(-60), rows,
+    updated: new Date().toISOString(), basis: 'stage', sections,
+    ledger_updated: LEDGER.updated || null, resolved: (LEDGER.resolved || []).slice(-80),
   });
 }
 

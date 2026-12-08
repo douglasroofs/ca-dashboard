@@ -152,11 +152,21 @@ async function compute(office, year, monthOnly, detail) {
   const since = monthOnly ? monthStart() : new Date(year, 0, 1);
   const hdr = { 'If-Status-Modified-Since': since.toISOString() };
   const details = []; const counts = {}; const seen = new Set(); const seenLead = new Set(); let eventsScanned = 0, pages = 0;
-  for (let page = 1; page <= 120; page++) {
-    const r = await srGet('/leadStatusHistories?perPage=' + CAP + '&page=' + page, hdr);
+  // Pages are fetched BATCH at a time in parallel (2026-12-08): one-by-one, the full-year pull ran past the
+  // nightly job's 4-minute timeout once December's history piled up. Pages are still processed in order.
+  const BATCH = 5;
+  let done = false;
+  for (let first = 1; first <= 120 && !done; first += BATCH) {
+    const nums = []; for (let p = first; p < first + BATCH && p <= 120; p++) nums.push(p);
+    const getPage = async (p) => { // rate-limited? back off and retry, never silently drop a page
+      for (let t = 0; ; t++) { const r = await srGet('/leadStatusHistories?perPage=' + CAP + '&page=' + p, hdr); if (r.status !== 429 || t >= 4) return r; await new Promise((ok) => setTimeout(ok, 1500 * (t + 1))); }
+    };
+    const got = await Promise.all(nums.map(getPage));
+  for (const r of got) {
+    if (r.status === 429) throw new Error('SalesRabbit rate limit (429) on leadStatusHistories');
     const data = (r.json && r.json.data) || {};
     const ids = Object.keys(data);
-    if (!ids.length) break;
+    if (!ids.length) { done = true; break; }
     pages++;
     let fresh = 0;
     for (const lid of ids) {
@@ -178,7 +188,8 @@ async function compute(office, year, monthOnly, detail) {
         if (detail) details.push({ lead: lid, rep: display[rk] || rk, date: d.toISOString().slice(0, 10), status: ev.name });
       }
     }
-    if (fresh === 0) break;
+    if (fresh === 0) { done = true; break; }
+  }
   }
   const lastMonth = (monthOnly || year === now.getFullYear()) ? now.getMonth() : 11;
   const firstMonth = monthOnly ? now.getMonth() : 0;

@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // scripts/refresh-punchout.js -- keep data/punchout-ledger.json current from /api/job-reps?punchout=1.
 //
-// Leap never records WHEN the PUNCH OUT customer flag was applied, so this ledger is the memory:
-//   customers[<customer_id>] = { first_seen, last_seen, customer, rep, number }   (still open)
-//   resolved[]              = { ...same, resolved, days }                          (dropped off the board)
-// first_seen is the earlier of the Punch Out stage entry date (when the endpoint knows it) and the
-// first night this script saw the customer. Once written, first_seen is never moved later.
+// Since 2026-12-08 the board is stage-based (Punch Out = active jobs, Warranty = old call backs), one row
+// per job. The ledger remembers each open job so we can log how long it took to clear:
+//   jobs[<job_id>] = { section, first_seen, last_seen, customer, rep, number, crew, company_crew }   (still open)
+//   resolved[]     = { ...same, job_id, resolved, days, moved_to? }                                  (left the stage)
+// first_seen = the date the job entered its stage (Leap stage_last_modified), else the first night seen.
+// A job that moves Punch Out -> Warranty is logged as cleared from Punch Out (moved_to: 'warranty')
+// and starts a new Warranty entry.
 //
 // Run nightly by .github/workflows/refresh-snapshots.yml after the SR snapshots; the commit redeploys
 // Vercel, and api/job-reps.js require()s the fresh ledger.
@@ -36,48 +38,61 @@ async function fetchJson(url, attempt = 1) {
 }
 
 async function main() {
-  let ledger = { updated: null, customers: {}, resolved: [] };
+  let ledger = { updated: null, jobs: {}, resolved: [] };
   if (fs.existsSync(FILE)) ledger = JSON.parse(fs.readFileSync(FILE, 'utf8'));
-  ledger.customers = ledger.customers || {}; ledger.resolved = ledger.resolved || [];
+  ledger.resolved = ledger.resolved || [];
+  if (!ledger.jobs) { // flag-era ledger (per customer): keep its resolved history, drop the open customers
+    ledger.resolved.forEach((r) => { if (!r.section) r.section = 'punchout'; });
+    delete ledger.customers; ledger.jobs = {};
+    console.log('converted flag-era ledger to the stage-based format');
+  }
 
   const url = `${BASE}/api/job-reps?punchout=1&t=${Date.now()}`;
   console.log(`GET ${url}`);
   const board = await fetchJson(url);
-  if (!Array.isArray(board.rows)) throw new Error('response has no rows[]');
+  if (!board.sections || !board.sections.punchout || !Array.isArray(board.sections.punchout.rows)) throw new Error('response has no sections.punchout.rows[]');
   const today = nyToday();
-  const open = new Set();
+  const open = new Map(); // job_id -> section
   const added = [], cleared = [];
 
-  for (const r of board.rows) {
-    const id = String(r.customer_id);
-    open.add(id);
-    const cur = ledger.customers[id];
-    // Stage entry date beats "first night seen" when it is earlier.
-    const evidence = r.since_source === 'stage' && r.since ? String(r.since).slice(0, 10) : today;
-    if (!cur) {
-      ledger.customers[id] = { first_seen: evidence, last_seen: today, customer: r.customer, rep: r.rep, crew: r.crew, company_crew: r.company_crew, number: r.number, source: r.source };
-      added.push(`${r.customer} (${r.source}, since ${evidence})`);
-    } else {
-      if (evidence < cur.first_seen) cur.first_seen = evidence;
-      Object.assign(cur, { last_seen: today, customer: r.customer, rep: r.rep, crew: r.crew, company_crew: r.company_crew, number: r.number, source: r.source });
+  for (const [section, sec] of Object.entries(board.sections)) {
+    for (const r of sec.rows || []) {
+      const id = String(r.job_id);
+      open.set(id, section);
+      const cur = ledger.jobs[id];
+      const info = { section, customer: r.customer, rep: r.rep, number: r.number, crew: r.crew, company_crew: r.company_crew };
+      const entered = r.since ? String(r.since).slice(0, 10) : today;
+      if (cur && cur.section !== section) { // moved between buckets: close the old entry
+        ledger.resolved.push(Object.assign({ job_id: id }, cur, { resolved: today, days: dayDiff(cur.first_seen, today), moved_to: section }));
+        cleared.push(`${cur.customer} ${cur.section}->${section}`);
+        delete ledger.jobs[id];
+      }
+      if (!ledger.jobs[id]) {
+        ledger.jobs[id] = Object.assign({ first_seen: entered, last_seen: today }, info);
+        added.push(`${r.customer} (${section}, since ${entered})`);
+      } else {
+        const j = ledger.jobs[id];
+        if (entered < j.first_seen) j.first_seen = entered;
+        Object.assign(j, info, { last_seen: today });
+      }
     }
   }
-  for (const id of Object.keys(ledger.customers)) {
+  for (const id of Object.keys(ledger.jobs)) {
     if (open.has(id)) continue;
-    const c = ledger.customers[id];
-    const days = dayDiff(c.first_seen, today);
-    ledger.resolved.push(Object.assign({ customer_id: id }, c, { resolved: today, days }));
-    delete ledger.customers[id];
-    cleared.push(`${c.customer} (${days}d)`);
+    const j = ledger.jobs[id];
+    const days = dayDiff(j.first_seen, today);
+    ledger.resolved.push(Object.assign({ job_id: id }, j, { resolved: today, days }));
+    delete ledger.jobs[id];
+    cleared.push(`${j.customer} (${j.section}, ${days}d)`);
   }
   ledger.resolved = ledger.resolved.slice(-500);
   ledger.updated = new Date().toISOString();
   fs.writeFileSync(FILE, JSON.stringify(ledger, null, 2) + '\n');
 
   const lines = [
-    `punchout: ${board.rows.length} open (${board.counts ? `${board.counts.flagged} flagged, ${board.counts.in_stage} in stage` : ''}); buckets ${JSON.stringify(board.buckets)}`,
-    `punchout: new ${added.length ? added.join(', ') : 'none'}`,
-    `punchout: cleared ${cleared.length ? cleared.join(', ') : 'none'}`,
+    ...Object.entries(board.sections).map(([k, s]) => `${k}: ${s.open} open; buckets ${JSON.stringify(s.buckets)}`),
+    `punchout ledger: new ${added.length ? added.join(', ') : 'none'}`,
+    `punchout ledger: cleared ${cleared.length ? cleared.join(', ') : 'none'}`,
   ];
   console.log(lines.join('\n'));
   const SUMMARY = process.env.SUMMARY_FILE;
