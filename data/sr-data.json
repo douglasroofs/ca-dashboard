@@ -21782,6 +21782,15 @@
       "date": "2026-12-08",
       "address": "12814 Pinecrest Rd, Herndon, VA",
       "ts": "2026-12-08T16:10:35.046Z"
+    },
+    {
+      "leadId": "87494",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-08",
+      "address": "12810 Pinecrest Rd, Herndon, VA",
+      "ts": "2026-12-08T16:17:25.804Z"
     }
   ]
 }
