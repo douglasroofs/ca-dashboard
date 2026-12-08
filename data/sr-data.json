@@ -21728,6 +21728,15 @@
       "date": "2026-12-07",
       "address": "",
       "ts": "2026-12-07T21:50:24.198Z"
+    },
+    {
+      "leadId": "87473",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-07",
+      "address": "21123 Fireside Ct, Sterling, VA",
+      "ts": "2026-12-08T15:50:06.794Z"
     }
   ]
 }
