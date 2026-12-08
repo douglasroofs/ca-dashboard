@@ -21890,6 +21890,15 @@
       "date": "2026-12-08",
       "address": "2536 Oakhampton Pl, Herndon, VA",
       "ts": "2026-12-08T16:55:37.885Z"
+    },
+    {
+      "leadId": "87546",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-08",
+      "address": "2539 Oakhampton Pl, Herndon, VA",
+      "ts": "2026-12-08T16:57:44.763Z"
     }
   ]
 }
