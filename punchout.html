@@ -61,6 +61,12 @@
   .stack{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--line);margin:4px 0 6px}
   .stack i{display:block;height:100%}
   .state{padding:30px;text-align:center;color:var(--dim)}
+  .sec{margin-bottom:38px;scroll-margin-top:12px}
+  h1.sh{font-size:20px;font-weight:700;margin:6px 0 14px;padding-left:12px;border-left:4px solid var(--blue)}
+  h1.sh span{font-size:13px;font-weight:400;color:var(--dim);margin-left:8px}
+  .jump{display:flex;gap:10px;margin-bottom:18px}
+  .jump a{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px;color:var(--ink);text-decoration:none;font-size:14px}
+  .jump a b{margin-left:6px} .jump a:hover{border-color:var(--dim)}
 </style>
 </head>
 <body>
@@ -71,10 +77,7 @@
 </header>
 <div class="wrap">
   <div class="bar">
-    <span class="rl">Bucket</span>
-    <button id="tPunch" class="on">Punch Out</button>
-    <button id="tWarr">Warranty</button>
-    <span class="rl" style="margin-left:6px">Show</span>
+    <span class="rl">Show</span>
     <button id="fAll" class="on">All open</button>
     <button id="fOld">8+ days</button>
     <input type="search" id="q" placeholder="Search customer, job, rep, crew, sub, address">
@@ -85,12 +88,11 @@
 </div>
 <script>
 var FRESH=0;function U(u){return FRESH?u+(u.indexOf('?')>-1?'&':'?')+'fresh='+FRESH:u}// Refresh -> bypass the 5-min edge cache
-var D=null, S={sec:'punchout', bucket:null, old:false, q:'', sort:'days', asc:false};
+var D=null, S={bk:{punchout:null,warranty:null}, old:false, q:'', sort:'days', asc:false};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
 var BK=['0-3','4-7','8-14','15+'];
 var BCLS={'0-3':'b0','4-7':'b1','8-14':'b2','15+':'b3',unknown:''};
 var fmtD=function(s){if(!s)return '-';var d=new Date(String(s).slice(0,10)+'T12:00:00');return isNaN(d)?esc(s):d.toLocaleDateString('en-US',{month:'short',day:'numeric'});};
-try{var h0=(location.hash||'').replace('#','');if(h0==='warranty')S.sec='warranty';}catch(e){}
 
 var tries=0;
 function load(){
@@ -112,19 +114,15 @@ load();
 
 function init(){
   document.getElementById('stamp').textContent='Updated '+new Date(D.updated).toLocaleString();
-  document.getElementById('tPunch').onclick=function(){S.sec='punchout';S.bucket=null;try{history.replaceState(null,'','#punchout')}catch(e){}draw();};
-  document.getElementById('tWarr').onclick=function(){S.sec='warranty';S.bucket=null;try{history.replaceState(null,'','#warranty')}catch(e){}draw();};
-  document.getElementById('fAll').onclick=function(){S.old=false;S.bucket=null;draw();};
-  document.getElementById('fOld').onclick=function(){S.old=!S.old;S.bucket=null;draw();};
+  document.getElementById('fAll').onclick=function(){S.old=false;S.bk={punchout:null,warranty:null};draw();};
+  document.getElementById('fOld').onclick=function(){S.old=!S.old;S.bk={punchout:null,warranty:null};draw();};
   document.getElementById('q').oninput=function(){S.q=this.value.toLowerCase();draw();};
   document.getElementById('rf').onclick=function(){FRESH=Date.now();load();};
   draw();
 }
-function sec(){return (D.sections||{})[S.sec]||{rows:[],buckets:{},open:0,name:S.sec};}
-
-function rows(){
-  return (sec().rows||[]).filter(function(r){
-    if(S.bucket&&r.bucket!==S.bucket)return false;
+function rows(X,key){
+  return (X.rows||[]).filter(function(r){
+    if(S.bk[key]&&r.bucket!==S.bk[key])return false;
     if(S.old&&!(r.days>=8))return false;
     if(S.q){var h=[r.customer,r.number,r.name,r.rep,r.company_crew,r.crew,r.address,r.division].join(' ').toLowerCase();if(h.indexOf(S.q)<0)return false;}
     return true;
@@ -136,25 +134,18 @@ function rows(){
     return S.asc?c:-c;
   });
 }
-
-function draw(){
-  var P=(D.sections||{}).punchout||{}, W=(D.sections||{}).warranty||{};
-  document.getElementById('tPunch').className=S.sec==='punchout'?'on':'';
-  document.getElementById('tWarr').className=S.sec==='warranty'?'on':'';
-  document.getElementById('tPunch').textContent='Punch Out ('+(P.open||0)+')';
-  document.getElementById('tWarr').textContent='Warranty ('+(W.open||0)+')';
-  document.getElementById('fAll').className=(!S.old&&!S.bucket)?'on':'';
-  document.getElementById('fOld').className=S.old?'on':'';
-  var X=sec(), b=X.buckets||{}, total=X.open||0, list=rows();
-  var label=S.sec==='warranty'?'Warranty call backs':'Open punch-outs';
-  var h='<div class="cards">';
-  h+='<div class="card all'+(!S.bucket?' on':'')+'" data-b=""><div class="label">'+label+'</div><div class="value">'+total+'</div><div class="sub">jobs in the Leap '+esc(X.name)+' stage</div></div>';
-  BK.forEach(function(k){h+='<div class="card '+BCLS[k]+(S.bucket===k?' on':'')+'" data-b="'+k+'"><div class="label">'+k+' days</div><div class="value">'+(b[k]||0)+'</div><div class="sub">'+(total?Math.round((b[k]||0)*100/total):0)+'% of open</div></div>';});
-  if(b.unknown)h+='<div class="card'+(S.bucket==='unknown'?' on':'')+'" data-b="unknown"><div class="label">No date</div><div class="value">'+b.unknown+'</div><div class="sub">no stage date in Leap</div></div>';
+var META={punchout:{title:'Punch Out',what:'Active jobs',label:'Open punch-outs',cls:'#1f6feb'},warranty:{title:'Warranty',what:'Old call backs',label:'Warranty call backs',cls:'#d29922'}};
+function block(key){
+  var X=(D.sections||{})[key]||{rows:[],buckets:{},open:0,name:key}, M=META[key], b=X.buckets||{}, total=X.open||0, list=rows(X,key), sel=S.bk[key];
+  var h='<div class="sec" id="'+key+'"><h1 class="sh" style="border-left-color:'+M.cls+'">'+M.title+' <span>'+M.what+' - jobs in the Leap '+esc(X.name)+' stage</span></h1>';
+  h+='<div class="cards">';
+  h+='<div class="card all'+(!sel?' on':'')+'" data-s="'+key+'" data-b=""><div class="label">'+M.label+'</div><div class="value">'+total+'</div><div class="sub">'+aging(X.rows)+'</div></div>';
+  BK.forEach(function(k){h+='<div class="card '+BCLS[k]+(sel===k?' on':'')+'" data-s="'+key+'" data-b="'+k+'"><div class="label">'+k+' days</div><div class="value">'+(b[k]||0)+'</div><div class="sub">'+(total?Math.round((b[k]||0)*100/total):0)+'% of open</div></div>';});
+  if(b.unknown)h+='<div class="card'+(sel==='unknown'?' on':'')+'" data-s="'+key+'" data-b="unknown"><div class="label">No date</div><div class="value">'+b.unknown+'</div><div class="sub">no stage date in Leap</div></div>';
   h+='</div>';
-  if(total){h+='<div class="stack">';BK.forEach(function(k){var n=b[k]||0;if(n)h+='<i class="'+BCLS[k]+'" style="width:'+(n*100/total)+'%;background:var(--'+BCLS[k]+')" title="'+k+' days: '+n+'"></i>';});h+='</div><div class="sm" style="margin-bottom:14px">'+aging(X.rows)+'</div>';}
-  h+='<div class="two"><section><h2>'+label+' ('+list.length+')</h2>';
-  if(!list.length)h+='<p class="muted">Nothing matches.</p>';
+  if(total){h+='<div class="stack">';BK.forEach(function(k){var n=b[k]||0;if(n)h+='<i style="width:'+(n*100/total)+'%;background:var(--'+BCLS[k]+')" title="'+k+' days: '+n+'"></i>';});h+='</div>';}
+  h+='<div class="two"><section><h2>'+M.label+' ('+list.length+')</h2>';
+  if(!list.length)h+='<p class="muted">'+(total?'Nothing matches.':'No jobs in this stage.')+'</p>';
   else{
     h+='<table><thead><tr>'+th('days','Days','num')+th('customer','Customer / job')+th('address','Address')+th('rep','Rep')+th('company_crew','Company crew')+th('crew','Sub')+th('since','In stage since')+'</tr></thead><tbody>';
     list.forEach(function(r){
@@ -166,11 +157,17 @@ function draw(){
     });
     h+='</tbody></table>';
   }
-  h+='</section><section>';
-  h+=byCompanyCrew(X.rows)+bySub(X.rows)+resolved(D.resolved);
-  h+='</section></div>';
+  h+='</section><section>'+byCompanyCrew(X.rows)+bySub(X.rows)+resolved(D.resolved,key)+'</section></div></div>';
+  return h;
+}
+function draw(){
+  var P=(D.sections||{}).punchout||{}, W=(D.sections||{}).warranty||{};
+  document.getElementById('fAll').className=(!S.old&&!S.bk.punchout&&!S.bk.warranty)?'on':'';
+  document.getElementById('fOld').className=S.old?'on':'';
+  var h='<div class="jump"><a href="#punchout">Punch Out <b>'+(P.open||0)+'</b></a><a href="#warranty">Warranty <b>'+(W.open||0)+'</b></a></div>';
+  h+=block('punchout')+block('warranty');
   document.getElementById('root').innerHTML=h;
-  Array.prototype.forEach.call(document.querySelectorAll('.card[data-b]'),function(el){el.onclick=function(){var k=el.getAttribute('data-b');S.bucket=(k&&S.bucket!==k)?k:null;S.old=false;draw();};});
+  Array.prototype.forEach.call(document.querySelectorAll('.card[data-b]'),function(el){el.onclick=function(){var s=el.getAttribute('data-s'),k=el.getAttribute('data-b');S.bk[s]=(k&&S.bk[s]!==k)?k:null;S.old=false;draw();};});
   Array.prototype.forEach.call(document.querySelectorAll('th[data-k]'),function(el){el.onclick=function(){var k=el.getAttribute('data-k');if(S.sort===k)S.asc=!S.asc;else{S.sort=k;S.asc=(k!=='days');}draw();};});
 }
 function th(k,label,cls){return '<th data-k="'+k+'" class="'+(cls||'')+(S.sort===k?' sorted'+(S.asc?' asc':''):'')+'">'+label+'</th>';}
@@ -179,7 +176,7 @@ function aging(js){
   if(!d.length)return '';
   d.sort(function(a,b){return a-b;});
   var avg=d.reduce(function(a,b){return a+b;},0)/d.length, med=d[Math.floor(d.length/2)];
-  return 'Average age '+avg.toFixed(1)+' days, median '+med+', oldest '+d[d.length-1]+'.';
+  return 'avg '+avg.toFixed(1)+'d, oldest '+d[d.length-1]+'d';
 }
 function rollup(js,title,note,keysOf,empty){
   var m={};
@@ -193,9 +190,9 @@ function rollup(js,title,note,keysOf,empty){
 var uniq=function(v,i,a){return v&&a.indexOf(v)===i;};
 function byCompanyCrew(js){return rollup(js,'Company crew','From the Leap Company Crew field. Jobs with more than one count for each.',function(r){return r.company_crew?r.company_crew.split(', ').filter(uniq):[];},'No company crew');}
 function bySub(js){var co=function(k){return k.replace(/\s*\([^)]*\)\s*$/,'');};return rollup(js,'Subcontractors','Labor / Sub(s) on the job. Jobs with more than one count for each.',function(r){return r.crew?r.crew.split(', ').map(co).filter(uniq):[];},'No sub');}
-function resolved(list){
-  list=(list||[]).filter(function(r){return (r.section||'punchout')===S.sec;}).slice().reverse();
-  var name=S.sec==='warranty'?'Warranty':'Punch Out';
+function resolved(list,key){
+  list=(list||[]).filter(function(r){return (r.section||'punchout')===key;}).slice().reverse();
+  var name=key==='warranty'?'Warranty':'Punch Out';
   var h='<h2 style="margin-top:22px">Recently cleared</h2>';
   if(!list.length)return h+'<p class="muted">Nothing yet - the nightly ledger logs a job here once it leaves the '+name+' stage.</p>';
   var d=list.map(function(r){return r.days;}).filter(function(x){return x!=null;});
