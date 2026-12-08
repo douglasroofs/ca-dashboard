@@ -21872,6 +21872,15 @@
       "date": "2026-12-08",
       "address": "2526 Brofferton Ct, Herndon, VA",
       "ts": "2026-12-08T16:49:35.203Z"
+    },
+    {
+      "leadId": "87527",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-08",
+      "address": "2535 Brofferton Ct, Herndon, VA",
+      "ts": "2026-12-08T16:51:37.815Z"
     }
   ]
 }
