@@ -22061,6 +22061,15 @@
       "date": "2026-12-08",
       "address": "2441 Arctic Fox Way, Reston, VA",
       "ts": "2026-12-08T18:18:43.714Z"
+    },
+    {
+      "leadId": "87648",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-08",
+      "address": "12351 Brown Fox Way, Reston, VA",
+      "ts": "2026-12-08T18:19:19.225Z"
     }
   ]
 }
