@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:34:33.861Z",
+  "updated": "2026-12-08T17:07:24.572Z",
   "resolved": [
     {
       "customer_id": "8489614",
@@ -289,5 +289,146 @@
       "section": "punchout"
     }
   ],
-  "jobs": {}
+  "jobs": {
+    "7031757": {
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-08",
+      "section": "punchout",
+      "customer": "Bill Watts",
+      "rep": "Isabelle Price",
+      "number": "2511-7857752-01",
+      "crew": "Trendy Build (Walter Diaz)",
+      "company_crew": "Mike Mendez"
+    },
+    "7967763": {
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
+      "section": "punchout",
+      "customer": "Helen Mooty",
+      "rep": "Harvey Shoemaker",
+      "number": "2606-8789716-01",
+      "crew": "Pablo Remodeling Services (Fernando Perez)",
+      "company_crew": "Mike Mendez"
+    },
+    "8121490": {
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-08",
+      "section": "punchout",
+      "customer": "Sandra Lind",
+      "rep": "Michael McCarthy",
+      "number": "2608-8920481-01",
+      "crew": "Pablo Remodeling Services (Fernando Perez), Pro Gutters LLC (Erik Cruz)",
+      "company_crew": "Doug Rimel"
+    },
+    "8383313": {
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-08",
+      "section": "punchout",
+      "customer": "Sari Diller",
+      "rep": "Andrew Prickel",
+      "number": "2609-9143301-01",
+      "crew": "Pablo Remodeling Services (Fernando Perez)",
+      "company_crew": "Doug Rimel"
+    },
+    "8402964": {
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Mary Ann Searby",
+      "rep": "Nick Seward",
+      "number": "2610-9167021-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8403075": {
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Zen Munn",
+      "rep": "Nick Seward",
+      "number": "2610-9167109-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8528382": {
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Cheryl Blair-Kijewski",
+      "rep": "Nick Seward",
+      "number": "2610-9279671-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8602873": {
+      "first_seen": "2026-11-12",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Arnold Baker",
+      "rep": "Nick Seward",
+      "number": "2611-9343590-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8611919": {
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Bryant Smith",
+      "rep": "Nick Seward",
+      "number": "2611-9350720-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8646876": {
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "James McBride",
+      "rep": "Nick Seward",
+      "number": "2611-9380954-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8679777": {
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Sie Soheili",
+      "rep": "Nick Seward",
+      "number": "2611-9408071-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8682239": {
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Catherine Nocera",
+      "rep": "Nick Seward",
+      "number": "2611-9410615-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8682263": {
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Oezguer Gueler",
+      "rep": "Nick Seward",
+      "number": "2611-9410633-01",
+      "crew": null,
+      "company_crew": null
+    },
+    "8705360": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
+      "section": "warranty",
+      "customer": "Alexandra “Sasha” Clemmons",
+      "rep": "Nick Seward",
+      "number": "2612-9429821-01",
+      "crew": null,
+      "company_crew": null
+    }
+  }
 }
