@@ -22358,6 +22358,15 @@
       "date": "2026-12-09",
       "address": "43712 Biddle Ln, Chantilly, VA",
       "ts": "2026-12-09T19:26:38.808Z"
+    },
+    {
+      "leadId": "88059",
+      "repName": "Harvey Shoemaker",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-09",
+      "address": "9471 Stone Spring Dr, Mechanicsville, VA",
+      "ts": "2026-12-09T19:36:17.426Z"
     }
   ]
 }
