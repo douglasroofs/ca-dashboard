@@ -10,7 +10,7 @@
 
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-08T17:07:12.739Z",
+    "updated": "2026-12-09T14:30:57.411Z",
     "year": 2026,
     "months": [
       0,
@@ -52,7 +52,7 @@ const SNAPSHOTS = {
           0,
           2,
           5,
-          3,
+          2,
           4,
           1,
           1,
@@ -61,7 +61,7 @@ const SNAPSHOTS = {
           0,
           0
         ],
-        "total": 22
+        "total": 21
       },
       {
         "rep": "Steven Arevalo",
