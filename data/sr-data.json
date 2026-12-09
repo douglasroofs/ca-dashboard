@@ -22349,6 +22349,15 @@
       "date": "2026-12-09",
       "address": "3286 Leighton Boulevard, Toano, VA",
       "ts": "2026-12-09T19:18:08.835Z"
+    },
+    {
+      "leadId": "88043",
+      "repName": "David Kerns",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-09",
+      "address": "43712 Biddle Ln, Chantilly, VA",
+      "ts": "2026-12-09T19:26:38.808Z"
     }
   ]
 }
