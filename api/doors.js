@@ -9,7 +9,7 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-09T14:31:06.376Z",
+    "updated": "2026-12-09T15:01:25.806Z",
     "total": 1962,
     "reps": [
       {
@@ -175,20 +175,169 @@ const SNAPSHOTS = {
     ]
   },
   "richmond": {
-    "updated": "2026-11-10T13:41:22.566Z",
-    "total": 23,
+    "updated": "2026-12-09T15:01:35.915Z",
+    "total": 1962,
     "reps": [
       {
+        "rep": "Brendon Mccauley",
+        "doors": 324,
+        "team": "RVA"
+      },
+      {
+        "rep": "Jace Manoguerra",
+        "doors": 272,
+        "team": "other"
+      },
+      {
+        "rep": "James Miles",
+        "doors": 272,
+        "team": "RVA"
+      },
+      {
+        "rep": "Doug Coffman",
+        "doors": 223,
+        "team": "DC"
+      },
+      {
+        "rep": "Konnor Gubler",
+        "doors": 129,
+        "team": "DC"
+      },
+      {
+        "rep": "Paolo Castillo",
+        "doors": 127,
+        "team": "DC"
+      },
+      {
+        "rep": "David Kerns",
+        "doors": 98,
+        "team": "DC"
+      },
+      {
+        "rep": "Lucas Morris",
+        "doors": 97,
+        "team": "DC"
+      },
+      {
+        "rep": "Jason Cresswell",
+        "doors": 93,
+        "team": "DC"
+      },
+      {
+        "rep": "Diamond Beverly",
+        "doors": 93,
+        "team": "other"
+      },
+      {
+        "rep": "Mike Mccarthy",
+        "doors": 83,
+        "team": "DC"
+      },
+      {
+        "rep": "Christian Brown",
+        "doors": 61,
+        "team": "RVA"
+      },
+      {
+        "rep": "Krysta Paulson",
+        "doors": 49,
+        "team": "DC"
+      },
+      {
         "rep": "Travis Kizzar",
-        "doors": 23,
-        "team": "selfgen"
+        "doors": 13,
+        "team": "RVA"
+      },
+      {
+        "rep": "Andrew Funk",
+        "doors": 8,
+        "team": "DC"
+      },
+      {
+        "rep": "Jack Obert",
+        "doors": 7,
+        "team": "DC"
+      },
+      {
+        "rep": "Brian Chandler",
+        "doors": 6,
+        "team": "RVA"
+      },
+      {
+        "rep": "Adam Mulvaney",
+        "doors": 5,
+        "team": "Office"
+      },
+      {
+        "rep": "Harvey Shoemaker",
+        "doors": 2,
+        "team": "RVA"
       }
     ],
     "allowedReps": [
-      "travis kizzar"
+      "kyle higginbotham",
+      "adam mulvaney",
+      "steven arevalo",
+      "marc mitchell",
+      "andrew funk",
+      "michael mccarthy",
+      "george bechara",
+      "jack obert",
+      "harvey shoemaker",
+      "kevin mahan",
+      "robert wilson",
+      "andrew prickel",
+      "sean beasy",
+      "christian brown",
+      "travis kizzar",
+      "david kerns",
+      "jason cresswell",
+      "liz charles",
+      "doug coffman",
+      "paolo castillo",
+      "lucas morris",
+      "brett jenkins",
+      "konnor gubler",
+      "krysta paulson",
+      "diamond beverly",
+      "brian chandler",
+      "quincy edwards",
+      "jace manoguerra",
+      "james miles",
+      "brendon mccauley"
     ],
     "roster": [
-      "Travis Kizzar"
+      "Kyle Higginbotham",
+      "Adam Mulvaney",
+      "Kyle Higginbotham",
+      "Steven Arevalo",
+      "Marc Mitchell",
+      "Andrew Funk",
+      "Mike Mccarthy",
+      "George Bechara",
+      "Jack Obert",
+      "Harvey Shoemaker",
+      "Kevin Mahan",
+      "Robert Mumford-Wilson",
+      "Andrew  Prickel",
+      "sean beasy",
+      "Christian Brown",
+      "Travis Kizzar",
+      "David Kerns",
+      "Jason Cresswell",
+      "Liz Charles",
+      "Doug Coffman",
+      "Paolo Castillo",
+      "Lucas Morris",
+      "Brett Jenkins",
+      "Konnor Gubler",
+      "Krysta Paulson",
+      "Diamond Beverly",
+      "Brian Chandler",
+      "Quincy Edwards",
+      "Jace Manoguerra",
+      "James Miles",
+      "Brendon Mccauley"
     ]
   }
 };
