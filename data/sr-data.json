@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -22313,6 +22313,15 @@
       "date": "2026-12-08",
       "address": "",
       "ts": "2026-12-08T21:41:17.952Z"
+    },
+    {
+      "leadId": "87863",
+      "repName": "Harvey Shoemaker",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-09",
+      "address": "8201 Diane Ln, Richmond, VA",
+      "ts": "2026-12-09T15:14:33.734Z"
     }
   ]
 }
