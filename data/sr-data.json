@@ -22322,6 +22322,15 @@
       "date": "2026-12-09",
       "address": "8201 Diane Ln, Richmond, VA",
       "ts": "2026-12-09T15:14:33.734Z"
+    },
+    {
+      "leadId": "87884",
+      "repName": "Michael McCarthy",
+      "status": "DRIVE-BY",
+      "isCA": false,
+      "date": "2026-12-09",
+      "address": "N Loop Trail, Centreville, VA",
+      "ts": "2026-12-09T17:46:51.311Z"
     }
   ]
 }
