@@ -22511,6 +22511,15 @@
       "date": "2026-12-10",
       "address": "5500 Little Falls Rd, Arlington, VA",
       "ts": "2026-12-10T19:04:19.824Z"
+    },
+    {
+      "leadId": "88401",
+      "repName": "Christian Brown",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-10",
+      "address": "11976 Old Washington Highway, Glen Allen, VA",
+      "ts": "2026-12-10T19:33:13.619Z"
     }
   ]
 }
