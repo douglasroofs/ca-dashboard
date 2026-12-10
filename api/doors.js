@@ -9,43 +9,48 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-09T19:08:09.262Z",
-    "total": 2105,
+    "updated": "2026-12-10T16:56:41.631Z",
+    "total": 2403,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 368,
+        "doors": 460,
         "team": "RVA"
       },
       {
         "rep": "Jace Manoguerra",
-        "doors": 308,
+        "doors": 349,
         "team": "other"
       },
       {
         "rep": "James Miles",
-        "doors": 296,
+        "doors": 340,
         "team": "RVA"
       },
       {
         "rep": "Doug Coffman",
-        "doors": 226,
+        "doors": 243,
         "team": "DC"
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 139,
+        "doors": 152,
         "team": "DC"
       },
       {
         "rep": "Konnor Gubler",
-        "doors": 134,
+        "doors": 149,
         "team": "DC"
       },
       {
         "rep": "Diamond Beverly",
-        "doors": 109,
+        "doors": 132,
         "team": "other"
+      },
+      {
+        "rep": "Jason Cresswell",
+        "doors": 131,
+        "team": "DC"
       },
       {
         "rep": "Lucas Morris",
@@ -54,22 +59,17 @@ const SNAPSHOTS = {
       },
       {
         "rep": "David Kerns",
-        "doors": 98,
-        "team": "DC"
-      },
-      {
-        "rep": "Jason Cresswell",
-        "doors": 93,
+        "doors": 99,
         "team": "DC"
       },
       {
         "rep": "Mike Mccarthy",
-        "doors": 83,
+        "doors": 88,
         "team": "DC"
       },
       {
         "rep": "Christian Brown",
-        "doors": 60,
+        "doors": 62,
         "team": "RVA"
       },
       {
@@ -79,12 +79,12 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Travis Kizzar",
-        "doors": 14,
+        "doors": 16,
         "team": "RVA"
       },
       {
         "rep": "Andrew Funk",
-        "doors": 8,
+        "doors": 10,
         "team": "DC"
       },
       {
@@ -104,8 +104,13 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Harvey Shoemaker",
-        "doors": 3,
+        "doors": 4,
         "team": "RVA"
+      },
+      {
+        "rep": "Marc Mitchell",
+        "doors": 2,
+        "team": "DC"
       }
     ],
     "allowedReps": [
