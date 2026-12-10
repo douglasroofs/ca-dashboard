@@ -22565,6 +22565,15 @@
       "date": "2026-12-10",
       "address": "6214 Bardu Ave, Springfield, VA",
       "ts": "2026-12-10T20:53:48.464Z"
+    },
+    {
+      "leadId": "88506",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "5212 22nd St N, Arlington, VA",
+      "ts": "2026-12-10T20:54:38.901Z"
     }
   ]
 }
