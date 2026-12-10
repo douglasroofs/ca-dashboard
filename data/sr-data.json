@@ -22493,6 +22493,15 @@
       "date": "2026-12-10",
       "address": "4428 Willow Woods Dr, Annandale, VA",
       "ts": "2026-12-10T18:19:05.461Z"
+    },
+    {
+      "leadId": "88401",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "11976 Old Washington Highway, Glen Allen, VA",
+      "ts": "2026-12-10T18:33:20.300Z"
     }
   ]
 }
