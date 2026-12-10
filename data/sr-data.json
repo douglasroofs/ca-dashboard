@@ -22538,6 +22538,15 @@
       "date": "2026-12-10",
       "address": "2122 N Harrison St, Arlington, VA",
       "ts": "2026-12-10T19:49:32.433Z"
+    },
+    {
+      "leadId": "88385",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "10475 Gregory Avenue, Glen Allen, VA",
+      "ts": "2026-12-10T20:10:25.692Z"
     }
   ]
 }
