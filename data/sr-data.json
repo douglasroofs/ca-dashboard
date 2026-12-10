@@ -22601,6 +22601,15 @@
       "date": "2026-12-10",
       "address": "11966 Old Washington Highway, Glen Allen, VA",
       "ts": "2026-12-10T21:01:11.172Z"
+    },
+    {
+      "leadId": "88521",
+      "repName": "David Kerns",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "6111 Bardu Ave, Springfield, VA",
+      "ts": "2026-12-10T21:36:10.855Z"
     }
   ]
 }
