@@ -9,32 +9,37 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-10T16:56:41.631Z",
-    "total": 2403,
+    "updated": "2026-12-10T21:01:01.949Z",
+    "total": 2595,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 460,
+        "doors": 507,
         "team": "RVA"
       },
       {
         "rep": "Jace Manoguerra",
-        "doors": 349,
+        "doors": 388,
         "team": "other"
       },
       {
         "rep": "James Miles",
-        "doors": 340,
+        "doors": 372,
         "team": "RVA"
       },
       {
         "rep": "Doug Coffman",
-        "doors": 243,
+        "doors": 253,
         "team": "DC"
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 152,
+        "doors": 160,
+        "team": "DC"
+      },
+      {
+        "rep": "Jason Cresswell",
+        "doors": 155,
         "team": "DC"
       },
       {
@@ -44,12 +49,12 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Diamond Beverly",
-        "doors": 132,
+        "doors": 137,
         "team": "other"
       },
       {
-        "rep": "Jason Cresswell",
-        "doors": 131,
+        "rep": "David Kerns",
+        "doors": 105,
         "team": "DC"
       },
       {
@@ -58,23 +63,23 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
-        "rep": "David Kerns",
-        "doors": 99,
-        "team": "DC"
-      },
-      {
         "rep": "Mike Mccarthy",
-        "doors": 88,
+        "doors": 92,
         "team": "DC"
       },
       {
         "rep": "Christian Brown",
-        "doors": 62,
+        "doors": 69,
         "team": "RVA"
       },
       {
         "rep": "Krysta Paulson",
         "doors": 49,
+        "team": "DC"
+      },
+      {
+        "rep": "Jack Obert",
+        "doors": 17,
         "team": "DC"
       },
       {
@@ -85,11 +90,6 @@ const SNAPSHOTS = {
       {
         "rep": "Andrew Funk",
         "doors": 10,
-        "team": "DC"
-      },
-      {
-        "rep": "Jack Obert",
-        "doors": 7,
         "team": "DC"
       },
       {

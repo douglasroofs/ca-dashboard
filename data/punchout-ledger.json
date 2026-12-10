@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:56:51.288Z",
+  "updated": "2026-12-10T21:01:08.362Z",
   "resolved": [
     {
       "customer_id": "8489614",
@@ -287,6 +287,32 @@
       "resolved": "2026-11-30",
       "days": 49,
       "section": "punchout"
+    },
+    {
+      "job_id": "8403075",
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-10",
+      "section": "warranty",
+      "customer": "Zen Munn",
+      "rep": "Nick Seward",
+      "number": "2610-9167109-01",
+      "crew": null,
+      "company_crew": null,
+      "resolved": "2026-12-10",
+      "days": 70
+    },
+    {
+      "job_id": "8705360",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-10",
+      "section": "warranty",
+      "customer": "Alexandra “Sasha” Clemmons",
+      "rep": "Nick Seward",
+      "number": "2612-9429821-01",
+      "crew": null,
+      "company_crew": null,
+      "resolved": "2026-12-10",
+      "days": 5
     }
   ],
   "jobs": {
@@ -337,16 +363,6 @@
       "customer": "Mary Ann Searby",
       "rep": "Nick Seward",
       "number": "2610-9167021-01",
-      "crew": null,
-      "company_crew": null
-    },
-    "8403075": {
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-12-10",
-      "section": "warranty",
-      "customer": "Zen Munn",
-      "rep": "Nick Seward",
-      "number": "2610-9167109-01",
       "crew": null,
       "company_crew": null
     },
@@ -417,16 +433,6 @@
       "customer": "Oezguer Gueler",
       "rep": "Nick Seward",
       "number": "2611-9410633-01",
-      "crew": null,
-      "company_crew": null
-    },
-    "8705360": {
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-10",
-      "section": "warranty",
-      "customer": "Alexandra “Sasha” Clemmons",
-      "rep": "Nick Seward",
-      "number": "2612-9429821-01",
       "crew": null,
       "company_crew": null
     }
