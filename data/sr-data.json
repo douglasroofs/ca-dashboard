@@ -22520,6 +22520,15 @@
       "date": "2026-12-10",
       "address": "11976 Old Washington Highway, Glen Allen, VA",
       "ts": "2026-12-10T19:33:13.619Z"
+    },
+    {
+      "leadId": "88448",
+      "repName": "Michael McCarthy",
+      "status": "RENTER",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "2112 N Huntington St, Arlington, VA",
+      "ts": "2026-12-10T19:34:14.563Z"
     }
   ]
 }
