@@ -22547,6 +22547,15 @@
       "date": "2026-12-10",
       "address": "10475 Gregory Avenue, Glen Allen, VA",
       "ts": "2026-12-10T20:10:25.692Z"
+    },
+    {
+      "leadId": "88502",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "13626 Old Dairy Rd, Herndon, VA",
+      "ts": "2026-12-10T20:47:58.980Z"
     }
   ]
 }
