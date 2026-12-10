@@ -22421,6 +22421,15 @@
       "date": "2026-12-10",
       "address": "1327 Murray Downs Way, Reston, VA",
       "ts": "2026-12-10T15:56:39.732Z"
+    },
+    {
+      "leadId": "88290",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-10",
+      "address": "1325 Murray Downs Way, Reston, VA",
+      "ts": "2026-12-10T15:56:48.532Z"
     }
   ]
 }
