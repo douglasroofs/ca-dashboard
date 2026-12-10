@@ -22457,6 +22457,15 @@
       "date": "2026-12-10",
       "address": "3217 Fox Mill Rd, Oakton, VA",
       "ts": "2026-12-10T17:41:38.467Z"
+    },
+    {
+      "leadId": "88372",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "12213 Folkstone Dr, Herndon, VA",
+      "ts": "2026-12-10T18:03:24.759Z"
     }
   ]
 }
