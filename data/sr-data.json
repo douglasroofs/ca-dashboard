@@ -22412,6 +22412,15 @@
       "date": "2026-12-10",
       "address": "14101 Sullyfield Cir, Chantilly, VA",
       "ts": "2026-12-10T15:29:53.146Z"
+    },
+    {
+      "leadId": "88289",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-10",
+      "address": "1327 Murray Downs Way, Reston, VA",
+      "ts": "2026-12-10T15:56:39.732Z"
     }
   ]
 }
