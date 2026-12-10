@@ -22574,6 +22574,15 @@
       "date": "2026-12-10",
       "address": "5212 22nd St N, Arlington, VA",
       "ts": "2026-12-10T20:54:38.901Z"
+    },
+    {
+      "leadId": "88507",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "6213 Bardu Ave, Springfield, VA",
+      "ts": "2026-12-10T20:55:11.820Z"
     }
   ]
 }
