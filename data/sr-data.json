@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -22394,6 +22394,15 @@
       "date": "2026-12-09",
       "address": "13451 Marble Rock Dr, Chantilly, VA",
       "ts": "2026-12-09T21:37:37.150Z"
+    },
+    {
+      "leadId": "88283",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-10",
+      "address": "1329 Murray Downs Way, Reston, VA",
+      "ts": "2026-12-10T15:07:21.686Z"
     }
   ]
 }
