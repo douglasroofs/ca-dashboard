@@ -22610,6 +22610,15 @@
       "date": "2026-12-10",
       "address": "6111 Bardu Ave, Springfield, VA",
       "ts": "2026-12-10T21:36:10.855Z"
+    },
+    {
+      "leadId": "88525",
+      "repName": "Christian Brown",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-10",
+      "address": "11854 Thomas Mill Drive, Glen Allen, VA",
+      "ts": "2026-12-10T22:54:08.973Z"
     }
   ]
 }
