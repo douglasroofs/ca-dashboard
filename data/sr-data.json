@@ -22592,6 +22592,15 @@
       "date": "2026-12-10",
       "address": "6200 Bardu Ave, Springfield, VA",
       "ts": "2026-12-10T21:00:21.473Z"
+    },
+    {
+      "leadId": "88509",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-10",
+      "address": "11966 Old Washington Highway, Glen Allen, VA",
+      "ts": "2026-12-10T21:01:11.172Z"
     }
   ]
 }
