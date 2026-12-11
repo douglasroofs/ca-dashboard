@@ -30,12 +30,12 @@ tfoot td{font-weight:700;background:#fafbfc;border-top:2px solid #e5e9f0}
 .rangebar .rl{font-size:12px;color:#6b7888;text-transform:uppercase;letter-spacing:.5px}
 .rangebar button.ghost{background:#fff;color:#1f6feb;border:1px solid #cfe0fb}
 .rangebar .note{font-size:12px;color:#6b7888;margin-left:auto}
-body.tv{cursor:none}
+body.tv{cursor:none;overflow:hidden}
 body.tv .nav,body.tv .rangebar,body.tv #rf{display:none}
-body.tv .wrap{max-width:none;padding:26px 40px}
-body.tv header{padding:20px 40px}body.tv header h1{font-size:30px}body.tv .meta{font-size:18px}
-body.tv .card{padding:20px 24px}body.tv .card .label{font-size:17px}body.tv .card .value{font-size:48px}body.tv .card .sub{font-size:15px}
-body.tv h2{font-size:26px}body.tv th{font-size:16px}body.tv td{font-size:24px;padding:14px 18px}body.tv .state{font-size:18px}
+body.tv .wrap{max-width:none;padding:14px 28px}
+body.tv header{padding:12px 28px}body.tv header h1{font-size:28px}body.tv .meta{font-size:16px}
+body.tv .cards{margin-bottom:12px}body.tv .card{padding:12px 20px}body.tv .card .label{font-size:15px;margin-bottom:4px}body.tv .card .value{font-size:42px}body.tv .card .sub{font-size:13px;margin-top:2px}
+body.tv h2{font-size:24px;margin:12px 0 8px !important}body.tv th{font-size:15px;padding:8px 16px}body.tv td{font-size:24px;padding:7px 16px}body.tv .state{font-size:16px;padding:8px}
 </style></head><body>
 <header><h1>Douglas Roofing - Sales (Month to Date)</h1><nav class="nav"><a href="/revenue.html" class="on">Sales</a><a href="/ca-bonus.html">YTD</a><a href="/marketing.html">Marketing</a><a href="/punchout.html">Punch Out</a><a href="/goals.html">Goals</a></nav><div class="hd"><span class="meta" id="upd"></span><button id="rf">Refresh</button></div></header>
 <div class="wrap">
@@ -210,6 +210,7 @@ if(!TEAM&&(Math.abs(gapAp)>1||Math.abs(gapCn)>1)){html+='<div class="state" styl
 if(!TEAM&&rev.inactive&&((+rev.inactive.approved_amount)||(+rev.inactive.contract_amount))){html+='<div class="state" style="color:#6b7888">Includes deactivated Leap users: '+fmt(rev.inactive.approved_amount)+' approved / '+fmt(rev.inactive.contract_amount)+' contract signed.</div>'}
 TEAMS.forEach(function(p){var g=rowsArr.filter(function(r){return r.team===p[0];});if(!g.length)return;g.sort(function(x,y){return (y.contract-x.contract)||(y.approved-x.approved)||(y.doors-x.doors)});var t=tot(g);var note=(p[0]==='__unassigned')?' · inactive reps, house accounts and names Leap reports that SalesRabbit does not':'';html+='<h2 style="margin-top:26px">'+p[1]+' <span style="color:#6b7888;font-weight:400">('+g.length+' reps · by Contract Signed'+note+')</span></h2>'+THEAD+g.map(rowH).join('')+'</tbody><tfoot>'+foot(t)+'</tfoot></table>';});
 document.getElementById('tw').innerHTML=html||'<div class="state">No activity in this period</div>';
+if(TV)fitTV();
 }
 document.getElementById('rf').addEventListener('click',function(){FRESH=Date.now();load(CUR);});
 document.getElementById('apply').addEventListener('click',function(){var s=document.getElementById('dFrom').value,e=document.getElementById('dTo').value;if(!s||!e){alert('Pick both a start and end date.');return}if(e<s){alert('End date is before start date.');return}load({start:s,end:e});});
@@ -217,7 +218,8 @@ document.getElementById('d7').addEventListener('click',function(){var n=new Date
 document.getElementById('reset').addEventListener('click',function(){var n=new Date();document.getElementById('dFrom').value=iso(new Date(n.getFullYear(),n.getMonth(),1));document.getElementById('dTo').value=iso(n);load(null);});
 if(TEAM){document.querySelector('header h1').textContent='Douglas Roofing - '+TEAM+' Team Sales (Month to Date)';document.title=TEAM+' Team - Sales';
 document.querySelector('.card.d .sub').textContent=TEAM+' team pins this month';}
-if(TV){document.body.className+=' tv';setInterval(function(){load(null)},10*60*1000);setTimeout(function(){location.reload()},6*60*60*1000);}
+function fitTV(){var b=document.body;b.style.zoom=1;var h=b.scrollHeight,w=b.scrollWidth;var z=Math.min((window.innerHeight-6)/h,(window.innerWidth)/w,1.6);b.style.zoom=Math.max(0.3,z);}
+if(TV){document.body.className+=' tv';window.addEventListener('resize',fitTV);setInterval(function(){load(null)},10*60*1000);setTimeout(function(){location.reload()},6*60*60*1000);}
 (function(){var n=new Date();document.getElementById('dFrom').value=iso(new Date(n.getFullYear(),n.getMonth(),1));document.getElementById('dTo').value=iso(n);})();
 load();
 </script>
