@@ -22637,6 +22637,15 @@
       "date": "2026-12-11",
       "address": "6314 Charnwood St, Springfield, VA",
       "ts": "2026-12-11T16:12:42.383Z"
+    },
+    {
+      "leadId": "88542",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-11",
+      "address": "6139 Bardu Ave, Springfield, VA",
+      "ts": "2026-12-11T16:32:45.346Z"
     }
   ]
 }
