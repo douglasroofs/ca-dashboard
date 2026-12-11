@@ -168,8 +168,12 @@ var rowsArr=Object.keys(map).map(function(k){return map[k]});
 // missing from the SalesRabbit roster -- and because the headline was the sum of
 // the surviving rows, that revenue vanished from the dashboard entirely. Those
 // reps now land in the Unassigned / Inactive group and stay in the total.
-var teamByRep=(dr&&dr.teamByRep)||{};
+var teamByRep=Object.assign({},(dr&&dr.teamByRep)||{});
+// Reps with no SalesRabbit account still need a team (2026-12-11). Keys are lower-case full names.
+// A real SalesRabbit team always wins; this only fills in reps SalesRabbit doesn't know.
 var haveTeams=Object.keys(teamByRep).length>0;
+var TEAM_OVERRIDE={'patrick parsons':'RVA'};
+if(haveTeams)Object.keys(TEAM_OVERRIDE).forEach(function(k){var kk=dkey(k);if(teamByRep[kk]===undefined)teamByRep[kk]=TEAM_OVERRIDE[k];});
 // Old snapshot keys (before team names were passed through as-is).
 var LEGACY={selfgen:'DC Self Gen',jack:'Jacks Team',mccarthy:'Mccarthy Team',inbound:'DC Inbound',retail:'Retail',other:'Other',noteam:''};
 var allowSet=new Set(dr.allowedReps||[]);
