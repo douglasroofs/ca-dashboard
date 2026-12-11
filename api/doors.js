@@ -9,12 +9,12 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-10T21:01:01.949Z",
-    "total": 2595,
+    "updated": "2026-12-11T14:04:52.059Z",
+    "total": 2614,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 507,
+        "doors": 516,
         "team": "RVA"
       },
       {
@@ -24,7 +24,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "James Miles",
-        "doors": 372,
+        "doors": 373,
         "team": "RVA"
       },
       {
@@ -34,7 +34,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 160,
+        "doors": 164,
         "team": "DC"
       },
       {
@@ -54,7 +54,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "David Kerns",
-        "doors": 105,
+        "doors": 106,
         "team": "DC"
       },
       {
@@ -69,7 +69,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Christian Brown",
-        "doors": 69,
+        "doors": 71,
         "team": "RVA"
       },
       {
@@ -109,8 +109,13 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Marc Mitchell",
-        "doors": 2,
+        "doors": 3,
         "team": "DC"
+      },
+      {
+        "rep": "Kyle Higginbotham",
+        "doors": 1,
+        "team": "Office"
       }
     ],
     "allowedReps": [
@@ -180,67 +185,67 @@ const SNAPSHOTS = {
     ]
   },
   "richmond": {
-    "updated": "2026-12-09T15:01:35.915Z",
-    "total": 1962,
+    "updated": "2026-12-11T14:05:02.140Z",
+    "total": 2614,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 324,
+        "doors": 516,
         "team": "RVA"
       },
       {
         "rep": "Jace Manoguerra",
-        "doors": 272,
+        "doors": 388,
         "team": "other"
       },
       {
         "rep": "James Miles",
-        "doors": 272,
+        "doors": 373,
         "team": "RVA"
       },
       {
         "rep": "Doug Coffman",
-        "doors": 223,
-        "team": "DC"
-      },
-      {
-        "rep": "Konnor Gubler",
-        "doors": 129,
+        "doors": 253,
         "team": "DC"
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 127,
-        "team": "DC"
-      },
-      {
-        "rep": "David Kerns",
-        "doors": 98,
-        "team": "DC"
-      },
-      {
-        "rep": "Lucas Morris",
-        "doors": 97,
+        "doors": 164,
         "team": "DC"
       },
       {
         "rep": "Jason Cresswell",
-        "doors": 93,
+        "doors": 155,
+        "team": "DC"
+      },
+      {
+        "rep": "Konnor Gubler",
+        "doors": 149,
         "team": "DC"
       },
       {
         "rep": "Diamond Beverly",
-        "doors": 93,
+        "doors": 137,
         "team": "other"
       },
       {
+        "rep": "David Kerns",
+        "doors": 106,
+        "team": "DC"
+      },
+      {
+        "rep": "Lucas Morris",
+        "doors": 99,
+        "team": "DC"
+      },
+      {
         "rep": "Mike Mccarthy",
-        "doors": 83,
+        "doors": 92,
         "team": "DC"
       },
       {
         "rep": "Christian Brown",
-        "doors": 61,
+        "doors": 71,
         "team": "RVA"
       },
       {
@@ -249,18 +254,18 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
+        "rep": "Jack Obert",
+        "doors": 17,
+        "team": "DC"
+      },
+      {
         "rep": "Travis Kizzar",
-        "doors": 13,
+        "doors": 16,
         "team": "RVA"
       },
       {
         "rep": "Andrew Funk",
-        "doors": 8,
-        "team": "DC"
-      },
-      {
-        "rep": "Jack Obert",
-        "doors": 7,
+        "doors": 10,
         "team": "DC"
       },
       {
@@ -275,8 +280,18 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Harvey Shoemaker",
-        "doors": 2,
+        "doors": 4,
         "team": "RVA"
+      },
+      {
+        "rep": "Marc Mitchell",
+        "doors": 3,
+        "team": "DC"
+      },
+      {
+        "rep": "Kyle Higginbotham",
+        "doors": 1,
+        "team": "Office"
       }
     ],
     "allowedReps": [
