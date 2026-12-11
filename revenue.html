@@ -30,6 +30,12 @@ tfoot td{font-weight:700;background:#fafbfc;border-top:2px solid #e5e9f0}
 .rangebar .rl{font-size:12px;color:#6b7888;text-transform:uppercase;letter-spacing:.5px}
 .rangebar button.ghost{background:#fff;color:#1f6feb;border:1px solid #cfe0fb}
 .rangebar .note{font-size:12px;color:#6b7888;margin-left:auto}
+body.tv{cursor:none}
+body.tv .nav,body.tv .rangebar,body.tv #rf{display:none}
+body.tv .wrap{max-width:none;padding:26px 40px}
+body.tv header{padding:20px 40px}body.tv header h1{font-size:30px}body.tv .meta{font-size:18px}
+body.tv .card{padding:20px 24px}body.tv .card .label{font-size:17px}body.tv .card .value{font-size:48px}body.tv .card .sub{font-size:15px}
+body.tv h2{font-size:26px}body.tv th{font-size:16px}body.tv td{font-size:24px;padding:14px 18px}body.tv .state{font-size:18px}
 </style></head><body>
 <header><h1>Douglas Roofing - Sales (Month to Date)</h1><nav class="nav"><a href="/revenue.html" class="on">Sales</a><a href="/ca-bonus.html">YTD</a><a href="/marketing.html">Marketing</a><a href="/punchout.html">Punch Out</a><a href="/goals.html">Goals</a></nav><div class="hd"><span class="meta" id="upd"></span><button id="rf">Refresh</button></div></header>
 <div class="wrap">
@@ -48,6 +54,9 @@ var fmt=function(n){return '$'+(Number(n)||0).toLocaleString('en-US',{minimumFra
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function norm(s){return String(s||'').trim().toLowerCase().replace(/\s+/g,' ')}
 var CUR=null;
+// TV / team mode (2026-12-11): /revenue.html?team=RVA&tv=1 -> one SalesRabbit team only, headline cards = that
+// team's totals, controls hidden, large type, reloads itself every 10 min. Without params the page is unchanged.
+var QP=new URLSearchParams(location.search),TEAM=(QP.get('team')||'').trim(),TV=QP.get('tv')==='1';
 function pad2(n){return (n<10?'0':'')+n}
 function iso(d){return d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate())}
 function fullMonthIdx(rg){var s=new Date(rg.start+'T12:00:00'),e=new Date(rg.end+'T12:00:00');if(s.getFullYear()!==(new Date()).getFullYear())return -1;if(s.getMonth()!==e.getMonth())return -1;if(s.getDate()!==1)return -1;var last=new Date(s.getFullYear(),s.getMonth()+1,0).getDate();if(e.getDate()!==last)return -1;return s.getMonth()}
@@ -116,7 +125,7 @@ function dkey(n){var x=norm(n);return ALIAS[x]||x}
 function load(rg){
 CUR=rg||null;
 var b=document.getElementById('rf');b.disabled=true;
-document.getElementById('tw').innerHTML='<div class="state">Loading...</div>';
+if(!(TV&&document.querySelector('#tw table')))document.getElementById('tw').innerHTML='<div class="state">Loading...</div>';
 // CAs = Leap CA signed date (Contingency Contract Signed Date) from /api/leap-extra?jobs=1, counted for
 // the exact range shown -- any range works. SalesRabbit only supplies doors now (2026-11-10).
 var _now=new Date();
@@ -172,16 +181,18 @@ r.team=(teamByRep[k]!==undefined)?(LEGACY[teamByRep[k]]!==undefined?LEGACY[teamB
 // active SalesRabbit user -> "Unassigned / Inactive".
 var _tn={};rowsArr.forEach(function(r){if(r.team&&r.team!=='__unassigned'&&r.team!=='all')_tn[r.team]=1;});
 var TEAMS=haveTeams?Object.keys(_tn).sort(function(a,b){return a.localeCompare(b)}).map(function(t){return [t,t]}).concat([['','No team set in SalesRabbit'],['__unassigned','Unassigned / Inactive — not on the SalesRabbit roster']]):[['all','All Reps']];
+if(TEAM)TEAMS=TEAMS.filter(function(p){return norm(p[0])===norm(TEAM)});
 function tot(a){var t={d:0,c:0,ap:0,cn:0};a.forEach(function(r){t.d+=(r.doors||0);t.c+=(r.cas||0);t.ap+=(r.approved||0);t.cn+=(r.contract||0)});return t}
 function ratio(d,c){return c>0?Math.round(d/c):'—';}
 function rowH(r,i){return '<tr><td class="rank">'+(i+1)+'</td><td>'+esc(r.rep)+'</td><td class="num">'+(S.srState==='ok'?(r.doors||0):'—')+'</td><td class="num">'+(r.cas||0)+'</td><td class="num">'+(S.srState==='ok'?ratio(r.doors||0,r.cas||0):'—')+'</td><td class="num">'+fmt(r.approved)+'</td><td class="num" style="font-weight:600">'+fmt(r.contract)+'</td></tr>';}
 function foot(t){return '<tr><td></td><td>Total</td><td class="num">'+(S.srState==='ok'?t.d:'—')+'</td><td class="num">'+t.c+'</td><td class="num">'+(S.srState==='ok'?ratio(t.d,t.c):'—')+'</td><td class="num">'+fmt(t.ap)+'</td><td class="num">'+fmt(t.cn)+'</td></tr>';}
 var THEAD='<table><thead><tr><th class="rank">#</th><th>Rep</th><th class="num">Doors</th><th class="num">CAs</th><th class="num">Doors/CA</th><th class="num">Approved</th><th class="num">Contract Signed</th></tr></thead><tbody>';
-var off=tot(rowsArr);
+var scope=TEAM?rowsArr.filter(function(r){return norm(r.team)===norm(TEAM)}):rowsArr;
+var off=tot(scope);
 // Headline = Leap's own company total INCLUDING deactivated users, not the sum of
 // the rendered rows. companyAll comes straight off the same report endpoint Leap's
 // Sales Performance Report uses, so it reconciles with a report run there.
-var cAll=rev.companyAll||rev.company||null;
+var cAll=TEAM?null:(rev.companyAll||rev.company||null);
 var headAp=cAll?(+cAll.approved_amount||0):off.ap;
 var headCn=cAll?(+cAll.contract_amount||0):off.cn;
 document.getElementById('cDr').textContent=(S.srState==='ok')?off.d:(S.srState==='timeout'?'—':'...');
@@ -195,8 +206,8 @@ else if(dr.partial){html+='<div class="state" style="color:#b45309">Doors are in
 // Attribution check: every dollar in the headline should appear in a row below.
 // If it does not, say so out loud rather than quietly under-reporting.
 var gapAp=Math.round((headAp-off.ap)*100)/100, gapCn=Math.round((headCn-off.cn)*100)/100;
-if(Math.abs(gapAp)>1||Math.abs(gapCn)>1){html+='<div class="state" style="color:#b45309">Unattributed to any rep: '+fmt(gapAp)+' approved / '+fmt(gapCn)+' contract signed. Headline totals come from Leap; the difference is revenue Leap reports at company level but not against a rep row.</div>'}
-if(rev.inactive&&((+rev.inactive.approved_amount)||(+rev.inactive.contract_amount))){html+='<div class="state" style="color:#6b7888">Includes deactivated Leap users: '+fmt(rev.inactive.approved_amount)+' approved / '+fmt(rev.inactive.contract_amount)+' contract signed.</div>'}
+if(!TEAM&&(Math.abs(gapAp)>1||Math.abs(gapCn)>1)){html+='<div class="state" style="color:#b45309">Unattributed to any rep: '+fmt(gapAp)+' approved / '+fmt(gapCn)+' contract signed. Headline totals come from Leap; the difference is revenue Leap reports at company level but not against a rep row.</div>'}
+if(!TEAM&&rev.inactive&&((+rev.inactive.approved_amount)||(+rev.inactive.contract_amount))){html+='<div class="state" style="color:#6b7888">Includes deactivated Leap users: '+fmt(rev.inactive.approved_amount)+' approved / '+fmt(rev.inactive.contract_amount)+' contract signed.</div>'}
 TEAMS.forEach(function(p){var g=rowsArr.filter(function(r){return r.team===p[0];});if(!g.length)return;g.sort(function(x,y){return (y.contract-x.contract)||(y.approved-x.approved)||(y.doors-x.doors)});var t=tot(g);var note=(p[0]==='__unassigned')?' · inactive reps, house accounts and names Leap reports that SalesRabbit does not':'';html+='<h2 style="margin-top:26px">'+p[1]+' <span style="color:#6b7888;font-weight:400">('+g.length+' reps · by Contract Signed'+note+')</span></h2>'+THEAD+g.map(rowH).join('')+'</tbody><tfoot>'+foot(t)+'</tfoot></table>';});
 document.getElementById('tw').innerHTML=html||'<div class="state">No activity in this period</div>';
 }
@@ -204,6 +215,9 @@ document.getElementById('rf').addEventListener('click',function(){FRESH=Date.now
 document.getElementById('apply').addEventListener('click',function(){var s=document.getElementById('dFrom').value,e=document.getElementById('dTo').value;if(!s||!e){alert('Pick both a start and end date.');return}if(e<s){alert('End date is before start date.');return}load({start:s,end:e});});
 document.getElementById('d7').addEventListener('click',function(){var n=new Date();var s=new Date(n.getTime()-6*864e5);document.getElementById('dFrom').value=iso(s);document.getElementById('dTo').value=iso(n);load({start:iso(s),end:iso(n)});});
 document.getElementById('reset').addEventListener('click',function(){var n=new Date();document.getElementById('dFrom').value=iso(new Date(n.getFullYear(),n.getMonth(),1));document.getElementById('dTo').value=iso(n);load(null);});
+if(TEAM){document.querySelector('header h1').textContent='Douglas Roofing - '+TEAM+' Team Sales (Month to Date)';document.title=TEAM+' Team - Sales';
+document.querySelector('.card.d .sub').textContent=TEAM+' team pins this month';}
+if(TV){document.body.className+=' tv';setInterval(function(){load(null)},10*60*1000);setTimeout(function(){location.reload()},6*60*60*1000);}
 (function(){var n=new Date();document.getElementById('dFrom').value=iso(new Date(n.getFullYear(),n.getMonth(),1));document.getElementById('dTo').value=iso(n);})();
 load();
 </script>
