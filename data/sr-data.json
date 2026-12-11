@@ -22862,6 +22862,15 @@
       "date": "2026-12-11",
       "address": "2213 N Illinois St, Arlington, VA",
       "ts": "2026-12-11T20:17:42.487Z"
+    },
+    {
+      "leadId": "88829",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-11",
+      "address": "43712 Biddle Ln, Chantilly, VA",
+      "ts": "2026-12-11T20:21:35.660Z"
     }
   ]
 }
