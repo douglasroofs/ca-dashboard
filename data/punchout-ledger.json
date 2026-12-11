@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:01:08.362Z",
+  "updated": "2026-12-11T22:08:27.067Z",
   "resolved": [
     {
       "customer_id": "8489614",
@@ -318,7 +318,7 @@
   "jobs": {
     "7031757": {
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "punchout",
       "customer": "Bill Watts",
       "rep": "Isabelle Price",
@@ -328,7 +328,7 @@
     },
     "7967763": {
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "punchout",
       "customer": "Helen Mooty",
       "rep": "Harvey Shoemaker",
@@ -338,7 +338,7 @@
     },
     "8121490": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "punchout",
       "customer": "Sandra Lind",
       "rep": "Michael McCarthy",
@@ -348,7 +348,7 @@
     },
     "8383313": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "punchout",
       "customer": "Sari Diller",
       "rep": "Andrew Prickel",
@@ -358,7 +358,7 @@
     },
     "8402964": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "warranty",
       "customer": "Mary Ann Searby",
       "rep": "Nick Seward",
@@ -368,7 +368,7 @@
     },
     "8528382": {
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "warranty",
       "customer": "Cheryl Blair-Kijewski",
       "rep": "Nick Seward",
@@ -378,7 +378,7 @@
     },
     "8602873": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "warranty",
       "customer": "Arnold Baker",
       "rep": "Nick Seward",
@@ -388,7 +388,7 @@
     },
     "8611919": {
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "warranty",
       "customer": "Bryant Smith",
       "rep": "Nick Seward",
@@ -398,7 +398,7 @@
     },
     "8646876": {
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "warranty",
       "customer": "James McBride",
       "rep": "Nick Seward",
@@ -408,7 +408,7 @@
     },
     "8679777": {
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "warranty",
       "customer": "Sie Soheili",
       "rep": "Nick Seward",
@@ -418,7 +418,7 @@
     },
     "8682239": {
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "warranty",
       "customer": "Catherine Nocera",
       "rep": "Nick Seward",
@@ -428,7 +428,7 @@
     },
     "8682263": {
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "section": "warranty",
       "customer": "Oezguer Gueler",
       "rep": "Nick Seward",
