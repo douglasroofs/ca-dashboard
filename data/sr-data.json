@@ -22646,6 +22646,15 @@
       "date": "2026-12-11",
       "address": "6139 Bardu Ave, Springfield, VA",
       "ts": "2026-12-11T16:32:45.346Z"
+    },
+    {
+      "leadId": "88547",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-12-11",
+      "address": "6236 Greeley Blvd, Springfield, VA",
+      "ts": "2026-12-11T16:46:41.557Z"
     }
   ]
 }
