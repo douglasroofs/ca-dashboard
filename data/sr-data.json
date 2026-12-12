@@ -23006,6 +23006,15 @@
       "date": "2026-12-12",
       "address": "1422 E St, Woodbridge, VA",
       "ts": "2026-12-12T17:01:30.938Z"
+    },
+    {
+      "leadId": "88982",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-12",
+      "address": "4779 Kelly Rd, Woodbridge, VA",
+      "ts": "2026-12-12T17:20:09.336Z"
     }
   ]
 }
