@@ -9,22 +9,22 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-11T22:08:21.265Z",
-    "total": 2993,
+    "updated": "2026-12-12T20:53:38.625Z",
+    "total": 3209,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 573,
+        "doors": 572,
         "team": "RVA"
       },
       {
         "rep": "Jace Manoguerra",
-        "doors": 481,
+        "doors": 540,
         "team": "RVA"
       },
       {
         "rep": "James Miles",
-        "doors": 437,
+        "doors": 478,
         "team": "RVA"
       },
       {
@@ -34,12 +34,22 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 178,
+        "doors": 211,
+        "team": "DC"
+      },
+      {
+        "rep": "Konnor Gubler",
+        "doors": 172,
         "team": "DC"
       },
       {
         "rep": "Jason Cresswell",
-        "doors": 169,
+        "doors": 171,
+        "team": "DC"
+      },
+      {
+        "rep": "Lucas Morris",
+        "doors": 146,
         "team": "DC"
       },
       {
@@ -48,28 +58,18 @@ const SNAPSHOTS = {
         "team": "RVA"
       },
       {
-        "rep": "Konnor Gubler",
-        "doors": 144,
-        "team": "DC"
-      },
-      {
         "rep": "David Kerns",
-        "doors": 125,
-        "team": "DC"
-      },
-      {
-        "rep": "Lucas Morris",
-        "doors": 122,
+        "doors": 138,
         "team": "DC"
       },
       {
         "rep": "Mike Mccarthy",
-        "doors": 108,
+        "doors": 122,
         "team": "DC"
       },
       {
         "rep": "Christian Brown",
-        "doors": 71,
+        "doors": 70,
         "team": "RVA"
       },
       {
@@ -84,12 +84,12 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Travis Kizzar",
-        "doors": 17,
+        "doors": 20,
         "team": "RVA"
       },
       {
         "rep": "Andrew Funk",
-        "doors": 10,
+        "doors": 11,
         "team": "DC"
       },
       {
