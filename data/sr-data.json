@@ -23105,6 +23105,15 @@
       "date": "2026-12-12",
       "address": "6015 20th St N, Arlington, VA",
       "ts": "2026-12-12T19:55:47.196Z"
+    },
+    {
+      "leadId": "89093",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-12",
+      "address": "14984 Slippery Elm Ct, Woodbridge, VA",
+      "ts": "2026-12-12T19:57:37.236Z"
     }
   ]
 }
