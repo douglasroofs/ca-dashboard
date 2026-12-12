@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -22943,6 +22943,15 @@
       "date": "2026-12-11",
       "address": "43313 Burke Dale St, Chantilly, VA",
       "ts": "2026-12-11T21:02:48.240Z"
+    },
+    {
+      "leadId": "47809",
+      "repName": "David Kerns",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-12",
+      "address": "9304 Jan St, Manassas Park, VA",
+      "ts": "2026-12-12T15:39:35.813Z"
     }
   ]
 }
