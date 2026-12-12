@@ -22952,6 +22952,15 @@
       "date": "2026-12-12",
       "address": "9304 Jan St, Manassas Park, VA",
       "ts": "2026-12-12T15:39:35.813Z"
+    },
+    {
+      "leadId": "88930",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-12",
+      "address": "9322 Brandon St, Manassas Park, VA",
+      "ts": "2026-12-12T15:48:41.900Z"
     }
   ]
 }
