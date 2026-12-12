@@ -23015,6 +23015,15 @@
       "date": "2026-12-12",
       "address": "4779 Kelly Rd, Woodbridge, VA",
       "ts": "2026-12-12T17:20:09.336Z"
+    },
+    {
+      "leadId": "89049",
+      "repName": "David Kerns",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-12",
+      "address": "14867 Harvest Moon Ln, Woodbridge, VA",
+      "ts": "2026-12-12T19:11:33.872Z"
     }
   ]
 }
