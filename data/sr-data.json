@@ -23177,6 +23177,15 @@
       "date": "2026-12-12",
       "address": "7806 Tayloe Dr, Manassas, VA",
       "ts": "2026-12-12T20:16:14.066Z"
+    },
+    {
+      "leadId": "89110",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-12",
+      "address": "13187 Rettew Dr, Manassas, VA",
+      "ts": "2026-12-12T20:22:30.425Z"
     }
   ]
 }
