@@ -22997,6 +22997,15 @@
       "date": "2026-12-12",
       "address": "8205 Ancient Oak Ct, Manassas, VA",
       "ts": "2026-12-12T16:22:08.046Z"
+    },
+    {
+      "leadId": "88969",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-12",
+      "address": "1422 E St, Woodbridge, VA",
+      "ts": "2026-12-12T17:01:30.938Z"
     }
   ]
 }
