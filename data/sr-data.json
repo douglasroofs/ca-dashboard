@@ -23249,6 +23249,15 @@
       "date": "2026-12-13",
       "address": "6200 Knoll View Pl, Centreville, VA",
       "ts": "2026-12-13T18:20:51.374Z"
+    },
+    {
+      "leadId": "89187",
+      "repName": "Michael McCarthy",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-13",
+      "address": "6200 Knoll View Pl, Centreville, VA",
+      "ts": "2026-12-13T18:42:45.973Z"
     }
   ]
 }
