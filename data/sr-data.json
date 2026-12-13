@@ -23240,6 +23240,15 @@
       "date": "2026-12-13",
       "address": "6413 Gristmill Square Trace, Centreville, VA",
       "ts": "2026-12-13T17:26:37.641Z"
+    },
+    {
+      "leadId": "89187",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-13",
+      "address": "6200 Knoll View Pl, Centreville, VA",
+      "ts": "2026-12-13T18:20:51.374Z"
     }
   ]
 }
