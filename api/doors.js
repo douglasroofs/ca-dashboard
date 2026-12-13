@@ -9,22 +9,22 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-12T20:53:38.625Z",
-    "total": 3209,
+    "updated": "2026-12-13T20:02:31.184Z",
+    "total": 3303,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 572,
+        "doors": 591,
         "team": "RVA"
       },
       {
         "rep": "Jace Manoguerra",
-        "doors": 540,
+        "doors": 560,
         "team": "RVA"
       },
       {
         "rep": "James Miles",
-        "doors": 478,
+        "doors": 484,
         "team": "RVA"
       },
       {
@@ -34,7 +34,12 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 211,
+        "doors": 227,
+        "team": "DC"
+      },
+      {
+        "rep": "Lucas Morris",
+        "doors": 172,
         "team": "DC"
       },
       {
@@ -48,28 +53,23 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
-        "rep": "Lucas Morris",
-        "doors": 146,
-        "team": "DC"
-      },
-      {
         "rep": "Diamond Beverly",
-        "doors": 145,
+        "doors": 143,
         "team": "RVA"
       },
       {
         "rep": "David Kerns",
-        "doors": 138,
+        "doors": 139,
         "team": "DC"
       },
       {
         "rep": "Mike Mccarthy",
-        "doors": 122,
+        "doors": 124,
         "team": "DC"
       },
       {
         "rep": "Christian Brown",
-        "doors": 70,
+        "doors": 74,
         "team": "RVA"
       },
       {
@@ -84,7 +84,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Travis Kizzar",
-        "doors": 20,
+        "doors": 22,
         "team": "RVA"
       },
       {
