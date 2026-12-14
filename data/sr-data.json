@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -23258,6 +23258,15 @@
       "date": "2026-12-13",
       "address": "6200 Knoll View Pl, Centreville, VA",
       "ts": "2026-12-13T18:42:45.973Z"
+    },
+    {
+      "leadId": "89230",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-14",
+      "address": "159 Marywood Drive, Williamsburg, VA",
+      "ts": "2026-12-14T20:46:15.150Z"
     }
   ]
 }
