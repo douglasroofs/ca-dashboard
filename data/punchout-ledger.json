@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:04:39.920Z",
+  "updated": "2026-12-14T22:57:43.119Z",
   "resolved": [
     {
       "customer_id": "8489614",
@@ -313,20 +313,9 @@
       "company_crew": null,
       "resolved": "2026-12-10",
       "days": 5
-    }
-  ],
-  "jobs": {
-    "7031757": {
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-13",
-      "section": "punchout",
-      "customer": "Bill Watts",
-      "rep": "Isabelle Price",
-      "number": "2511-7857752-01",
-      "crew": "Trendy Build (Walter Diaz)",
-      "company_crew": "Mike Mendez"
     },
-    "7762996": {
+    {
+      "job_id": "7762996",
       "first_seen": "2026-11-12",
       "last_seen": "2026-12-13",
       "section": "punchout",
@@ -334,9 +323,12 @@
       "rep": "George Bechara",
       "number": "2605-8615931-01",
       "crew": "Trendy Build (Walter Diaz)",
-      "company_crew": "Mike Mendez"
+      "company_crew": "Mike Mendez",
+      "resolved": "2026-12-14",
+      "days": 32
     },
-    "7946956": {
+    {
+      "job_id": "7946956",
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-13",
       "section": "punchout",
@@ -344,11 +336,25 @@
       "rep": "Andrew Funk",
       "number": "2606-8769373-01",
       "crew": "Pablo Remodeling Services (Fernando Perez)",
+      "company_crew": "Mike Mendez",
+      "resolved": "2026-12-14",
+      "days": 20
+    }
+  ],
+  "jobs": {
+    "7031757": {
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-14",
+      "section": "punchout",
+      "customer": "Bill Watts",
+      "rep": "Isabelle Price",
+      "number": "2511-7857752-01",
+      "crew": "Trendy Build (Walter Diaz)",
       "company_crew": "Mike Mendez"
     },
     "7967763": {
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "punchout",
       "customer": "Helen Mooty",
       "rep": "Harvey Shoemaker",
@@ -358,7 +364,7 @@
     },
     "8121490": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "punchout",
       "customer": "Sandra Lind",
       "rep": "Michael McCarthy",
@@ -368,7 +374,7 @@
     },
     "8383313": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "punchout",
       "customer": "Sari Diller",
       "rep": "Andrew Prickel",
@@ -378,7 +384,7 @@
     },
     "8402964": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "warranty",
       "customer": "Mary Ann Searby",
       "rep": "Nick Seward",
@@ -388,7 +394,7 @@
     },
     "8528382": {
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "warranty",
       "customer": "Cheryl Blair-Kijewski",
       "rep": "Nick Seward",
@@ -398,7 +404,7 @@
     },
     "8602873": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "warranty",
       "customer": "Arnold Baker",
       "rep": "Nick Seward",
@@ -408,7 +414,7 @@
     },
     "8611919": {
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "warranty",
       "customer": "Bryant Smith",
       "rep": "Nick Seward",
@@ -418,7 +424,7 @@
     },
     "8646876": {
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "warranty",
       "customer": "James McBride",
       "rep": "Nick Seward",
@@ -428,7 +434,7 @@
     },
     "8679777": {
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "warranty",
       "customer": "Sie Soheili",
       "rep": "Nick Seward",
@@ -438,7 +444,7 @@
     },
     "8682239": {
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "warranty",
       "customer": "Catherine Nocera",
       "rep": "Nick Seward",
@@ -448,7 +454,7 @@
     },
     "8682263": {
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "section": "warranty",
       "customer": "Oezguer Gueler",
       "rep": "Nick Seward",
