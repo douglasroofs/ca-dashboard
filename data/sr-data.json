@@ -23285,6 +23285,15 @@
       "date": "2026-12-15",
       "address": "9342 Howard Drive, Mechanicsville, VA",
       "ts": "2026-12-15T18:12:43.432Z"
+    },
+    {
+      "leadId": "89321",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-15",
+      "address": "3535 Tarkington Lane, Silver Spring, MD",
+      "ts": "2026-12-15T18:23:07.715Z"
     }
   ]
 }
