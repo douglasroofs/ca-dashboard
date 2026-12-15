@@ -9,12 +9,12 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-14T22:57:36.890Z",
-    "total": 3258,
+    "updated": "2026-12-15T16:43:11.079Z",
+    "total": 3297,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 593,
+        "doors": 613,
         "team": "RVA"
       },
       {
@@ -24,12 +24,12 @@ const SNAPSHOTS = {
       },
       {
         "rep": "James Miles",
-        "doors": 484,
+        "doors": 500,
         "team": "RVA"
       },
       {
         "rep": "Doug Coffman",
-        "doors": 285,
+        "doors": 286,
         "team": "DC"
       },
       {
@@ -54,7 +54,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Diamond Beverly",
-        "doors": 143,
+        "doors": 144,
         "team": "RVA"
       },
       {
@@ -69,7 +69,7 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Christian Brown",
-        "doors": 75,
+        "doors": 76,
         "team": "RVA"
       },
       {
@@ -171,93 +171,83 @@ const SNAPSHOTS = {
     ]
   },
   "richmond": {
-    "updated": "2026-12-11T14:05:02.140Z",
-    "total": 2614,
+    "updated": "2026-12-15T16:43:21.627Z",
+    "total": 3297,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 516,
+        "doors": 613,
         "team": "RVA"
       },
       {
         "rep": "Jace Manoguerra",
-        "doors": 388,
-        "team": "other"
+        "doors": 560,
+        "team": "RVA"
       },
       {
         "rep": "James Miles",
-        "doors": 373,
+        "doors": 500,
         "team": "RVA"
       },
       {
         "rep": "Doug Coffman",
-        "doors": 253,
+        "doors": 286,
         "team": "DC"
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 164,
-        "team": "DC"
-      },
-      {
-        "rep": "Jason Cresswell",
-        "doors": 155,
-        "team": "DC"
-      },
-      {
-        "rep": "Konnor Gubler",
-        "doors": 149,
-        "team": "DC"
-      },
-      {
-        "rep": "Diamond Beverly",
-        "doors": 137,
-        "team": "other"
-      },
-      {
-        "rep": "David Kerns",
-        "doors": 106,
+        "doors": 227,
         "team": "DC"
       },
       {
         "rep": "Lucas Morris",
-        "doors": 99,
+        "doors": 172,
+        "team": "DC"
+      },
+      {
+        "rep": "Konnor Gubler",
+        "doors": 172,
+        "team": "DC"
+      },
+      {
+        "rep": "Jason Cresswell",
+        "doors": 171,
+        "team": "DC"
+      },
+      {
+        "rep": "Diamond Beverly",
+        "doors": 144,
+        "team": "RVA"
+      },
+      {
+        "rep": "David Kerns",
+        "doors": 139,
         "team": "DC"
       },
       {
         "rep": "Mike Mccarthy",
-        "doors": 92,
+        "doors": 124,
         "team": "DC"
       },
       {
         "rep": "Christian Brown",
-        "doors": 71,
+        "doors": 76,
         "team": "RVA"
       },
       {
-        "rep": "Krysta Paulson",
-        "doors": 49,
-        "team": "DC"
-      },
-      {
         "rep": "Jack Obert",
-        "doors": 17,
+        "doors": 67,
         "team": "DC"
       },
       {
         "rep": "Travis Kizzar",
-        "doors": 16,
+        "doors": 22,
         "team": "RVA"
       },
       {
         "rep": "Andrew Funk",
-        "doors": 10,
+        "doors": 11,
         "team": "DC"
-      },
-      {
-        "rep": "Brian Chandler",
-        "doors": 6,
-        "team": "RVA"
       },
       {
         "rep": "Adam Mulvaney",
@@ -304,9 +294,7 @@ const SNAPSHOTS = {
       "lucas morris",
       "brett jenkins",
       "konnor gubler",
-      "krysta paulson",
       "diamond beverly",
-      "brian chandler",
       "quincy edwards",
       "jace manoguerra",
       "james miles",
@@ -337,9 +325,7 @@ const SNAPSHOTS = {
       "Lucas Morris",
       "Brett Jenkins",
       "Konnor Gubler",
-      "Krysta Paulson",
       "Diamond Beverly",
-      "Brian Chandler",
       "Quincy Edwards",
       "Jace Manoguerra",
       "James Miles",
