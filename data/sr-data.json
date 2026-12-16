@@ -23501,6 +23501,15 @@
       "date": "2026-12-16",
       "address": "11279 Caruthers Way, Glen Allen, VA",
       "ts": "2026-12-16T21:25:25.654Z"
+    },
+    {
+      "leadId": "89451",
+      "repName": "Harvey Shoemaker",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-16",
+      "address": "9277 Howard Dr, Mechanicsville, VA",
+      "ts": "2026-12-16T21:27:08.833Z"
     }
   ]
 }
