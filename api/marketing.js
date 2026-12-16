@@ -93,6 +93,7 @@ const MARKETING_DIVISION = 7399;
 //   477 $10,242.17 (was $2,506.59 on 11-23), 819 $3,808.53 (was $712.21), 552 $1,361.96 (was $310.59).
 //   The 11-23 Nov figures were low - today's run rate (~$341/day NOVA, ~$127/day MD) matches Oct.
 //   Every closed month Mar-Oct re-checked and matches the rows below to the cent.
+// 2026-12-16 re-read (~10am ET): Dec MTD 477 $10,792.31, 819 $3,319.39, 552 $1,864.09; Jan-Nov all re-checked, unchanged.
 // November finalised 2026-12-08. December is month-to-date as of the read (asOf). Re-read early January and drop the asOf.
 const LSA_ACCOUNTS = [
   { id: '477-447-4205', label: 'Google LSA - NOVA', office: 'dc' },
@@ -114,10 +115,10 @@ const SPEND = {
     '2026-09': { '477-447-4205': 15781.82, '819-103-9280': 2769.83, '552-749-0839': 639.72 },
     '2026-10': { '477-447-4205': 7596.52, '819-103-9280': 3762.10, '552-749-0839': 475.81 },
     '2026-11': { '477-447-4205': 12716.47, '819-103-9280': 3808.53, '552-749-0839': 1741.84 }, // FINAL, read 2026-12-08
-    '2026-12': { '477-447-4205': 5239.81, '819-103-9280': 1968.54, '552-749-0839': 1222.53 }, // month to date, read 2026-12-08
+    '2026-12': { '477-447-4205': 10792.31, '819-103-9280': 3319.39, '552-749-0839': 1864.09 }, // month to date, read 2026-12-16
   },
   // 168-374-3174 PA re-checked 2026-12-08: $0.00 balance, last charge Sep 2025.
-  asOf: { '2026-12': '2026-12-07' },
+  asOf: { '2026-12': '2026-12-15' },
   // The NOVA account has no billing before March 2026; Jan/Feb NOVA LSA spend is unknown.
   missing: { '477-447-4205': ['2026-01', '2026-02'] },
 };
