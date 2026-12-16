@@ -23429,6 +23429,15 @@
       "date": "2026-12-16",
       "address": "10393 Sliding Hill Road, Ashland, VA",
       "ts": "2026-12-16T18:58:43.858Z"
+    },
+    {
+      "leadId": "89161",
+      "repName": "Christian Brown",
+      "status": "ICA",
+      "isCA": true,
+      "date": "2026-12-16",
+      "address": "13645 Solstice Close, Midlothian, VA",
+      "ts": "2026-12-16T19:12:36.888Z"
     }
   ]
 }
