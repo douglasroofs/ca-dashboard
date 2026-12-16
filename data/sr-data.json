@@ -23321,6 +23321,15 @@
       "date": "2026-12-16",
       "address": "6340 Crooked Oak Ln, Falls Church, VA",
       "ts": "2026-12-16T03:46:34.602Z"
+    },
+    {
+      "leadId": "89384",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-16",
+      "address": "14528 Smithwood Dr, Centreville, VA",
+      "ts": "2026-12-16T13:49:53.061Z"
     }
   ]
 }
