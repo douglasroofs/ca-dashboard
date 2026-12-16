@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -23312,6 +23312,15 @@
       "date": "2026-12-15",
       "address": "12192 Turning Branch Circle, Glen Allen, VA",
       "ts": "2026-12-15T21:14:25.914Z"
+    },
+    {
+      "leadId": "89383",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-16",
+      "address": "6340 Crooked Oak Ln, Falls Church, VA",
+      "ts": "2026-12-16T03:46:34.602Z"
     }
   ]
 }
