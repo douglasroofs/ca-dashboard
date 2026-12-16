@@ -23411,6 +23411,15 @@
       "date": "2026-12-16",
       "address": "2392 Ironwood Dr, Waldorf, MD",
       "ts": "2026-12-16T18:04:23.123Z"
+    },
+    {
+      "leadId": "89408",
+      "repName": "Harvey Shoemaker",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-16",
+      "address": "",
+      "ts": "2026-12-16T18:32:25.989Z"
     }
   ]
 }
