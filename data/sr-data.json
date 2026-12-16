@@ -23483,6 +23483,15 @@
       "date": "2026-12-16",
       "address": "9277 Howard Dr, Mechanicsville, VA",
       "ts": "2026-12-16T21:20:56.347Z"
+    },
+    {
+      "leadId": "89456",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-16",
+      "address": "11283 Caruthers Way, Glen Allen, VA",
+      "ts": "2026-12-16T21:23:32.205Z"
     }
   ]
 }
