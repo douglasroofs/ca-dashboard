@@ -23492,6 +23492,15 @@
       "date": "2026-12-16",
       "address": "11283 Caruthers Way, Glen Allen, VA",
       "ts": "2026-12-16T21:23:32.205Z"
+    },
+    {
+      "leadId": "89458",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-16",
+      "address": "11279 Caruthers Way, Glen Allen, VA",
+      "ts": "2026-12-16T21:25:25.654Z"
     }
   ]
 }
