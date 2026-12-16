@@ -23330,6 +23330,15 @@
       "date": "2026-12-16",
       "address": "14528 Smithwood Dr, Centreville, VA",
       "ts": "2026-12-16T13:49:53.061Z"
+    },
+    {
+      "leadId": "89385",
+      "repName": "David Kerns",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-16",
+      "address": "14528 Smithwood Dr, Centreville, VA",
+      "ts": "2026-12-16T13:50:02.538Z"
     }
   ]
 }
