@@ -23402,6 +23402,15 @@
       "date": "2026-12-16",
       "address": "2829 Barrow Place, Midlothian, VA",
       "ts": "2026-12-16T15:24:40.091Z"
+    },
+    {
+      "leadId": "89399",
+      "repName": "Michael McCarthy",
+      "status": "DRIVE-BY",
+      "isCA": false,
+      "date": "2026-12-16",
+      "address": "2392 Ironwood Dr, Waldorf, MD",
+      "ts": "2026-12-16T18:04:23.123Z"
     }
   ]
 }
