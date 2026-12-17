@@ -23564,6 +23564,15 @@
       "date": "2026-12-17",
       "address": "10020 Wintercrest Drive, Ashland, VA",
       "ts": "2026-12-17T17:30:12.873Z"
+    },
+    {
+      "leadId": "89484",
+      "repName": "Christian Brown",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-17",
+      "address": "10012 Wintercrest Drive, Ashland, VA",
+      "ts": "2026-12-17T17:32:08.597Z"
     }
   ]
 }
