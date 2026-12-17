@@ -9,17 +9,17 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-16T16:08:09.216Z",
-    "total": 3428,
+    "updated": "2026-12-17T11:47:41.008Z",
+    "total": 3501,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 620,
+        "doors": 621,
         "team": "RVA"
       },
       {
         "rep": "Jace Manoguerra",
-        "doors": 596,
+        "doors": 597,
         "team": "RVA"
       },
       {
@@ -29,18 +29,28 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Doug Coffman",
-        "doors": 286,
+        "doors": 296,
         "team": "DC"
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 227,
+        "doors": 237,
+        "team": "DC"
+      },
+      {
+        "rep": "Jason Cresswell",
+        "doors": 205,
         "team": "DC"
       },
       {
         "rep": "Diamond Beverly",
-        "doors": 181,
+        "doors": 182,
         "team": "RVA"
+      },
+      {
+        "rep": "Konnor Gubler",
+        "doors": 175,
+        "team": "DC"
       },
       {
         "rep": "Lucas Morris",
@@ -48,28 +58,18 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
-        "rep": "Jason Cresswell",
-        "doors": 172,
-        "team": "DC"
-      },
-      {
-        "rep": "Konnor Gubler",
-        "doors": 172,
-        "team": "DC"
-      },
-      {
         "rep": "David Kerns",
-        "doors": 141,
+        "doors": 146,
         "team": "DC"
       },
       {
         "rep": "Mike Mccarthy",
-        "doors": 125,
+        "doors": 126,
         "team": "DC"
       },
       {
         "rep": "Christian Brown",
-        "doors": 83,
+        "doors": 87,
         "team": "RVA"
       },
       {
@@ -88,14 +88,14 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
+        "rep": "Harvey Shoemaker",
+        "doors": 9,
+        "team": "RVA"
+      },
+      {
         "rep": "Robert Mumford-Wilson",
         "doors": 6,
         "team": "DC"
-      },
-      {
-        "rep": "Harvey Shoemaker",
-        "doors": 5,
-        "team": "RVA"
       },
       {
         "rep": "Adam Mulvaney",
