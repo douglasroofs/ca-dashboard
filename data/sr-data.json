@@ -23618,6 +23618,15 @@
       "date": "2026-12-17",
       "address": "7301 Smith Station Rd, Fredericksburg, VA",
       "ts": "2026-12-17T19:55:32.258Z"
+    },
+    {
+      "leadId": "89525",
+      "repName": "Michael McCarthy",
+      "status": "DRIVE-BY",
+      "isCA": false,
+      "date": "2026-12-17",
+      "address": "7006 Whitetail Ct, Fredericksburg, VA",
+      "ts": "2026-12-17T19:57:30.857Z"
     }
   ]
 }
