@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -23537,6 +23537,15 @@
       "date": "2026-12-16",
       "address": "13639 Solstice Close, Midlothian, VA",
       "ts": "2026-12-17T00:30:41.481Z"
+    },
+    {
+      "leadId": "89472",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-17",
+      "address": "42461 Mandolin St, Chantilly, VA",
+      "ts": "2026-12-17T16:05:48.493Z"
     }
   ]
 }
