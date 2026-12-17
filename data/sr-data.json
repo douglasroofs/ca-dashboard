@@ -23600,6 +23600,15 @@
       "date": "2026-12-17",
       "address": "6801 Buck Ln, Fredericksburg, VA",
       "ts": "2026-12-17T19:50:42.928Z"
+    },
+    {
+      "leadId": "89523",
+      "repName": "Michael McCarthy",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-17",
+      "address": "10925 Deerfield Dr, Fredericksburg, VA",
+      "ts": "2026-12-17T19:53:18.978Z"
     }
   ]
 }
