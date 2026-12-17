@@ -23690,6 +23690,15 @@
       "date": "2026-12-17",
       "address": "11516 Wood Brook Ct, Glen Allen, VA",
       "ts": "2026-12-17T21:45:10.040Z"
+    },
+    {
+      "leadId": "89552",
+      "repName": "Harvey Shoemaker",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-17",
+      "address": "201 Wood Brook Way, Glen Allen, VA",
+      "ts": "2026-12-17T21:47:16.134Z"
     }
   ]
 }
