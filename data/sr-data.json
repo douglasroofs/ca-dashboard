@@ -23708,6 +23708,15 @@
       "date": "2026-12-17",
       "address": "11532 Birchill Ln, Glen Allen, VA",
       "ts": "2026-12-17T21:49:13.049Z"
+    },
+    {
+      "leadId": "85812",
+      "repName": "Michael McCarthy",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-17",
+      "address": "5000 Langston Blvd, Arlington, VA",
+      "ts": "2026-12-17T22:26:42.476Z"
     }
   ]
 }
