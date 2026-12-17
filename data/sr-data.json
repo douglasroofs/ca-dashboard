@@ -23573,6 +23573,15 @@
       "date": "2026-12-17",
       "address": "10012 Wintercrest Drive, Ashland, VA",
       "ts": "2026-12-17T17:32:08.597Z"
+    },
+    {
+      "leadId": "89499",
+      "repName": "Harvey Shoemaker",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-17",
+      "address": "8306 Brookfield Rd, Richmond, VA",
+      "ts": "2026-12-17T18:56:56.764Z"
     }
   ]
 }
