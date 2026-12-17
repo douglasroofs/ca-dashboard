@@ -23528,6 +23528,15 @@
       "date": "2026-12-16",
       "address": "13639 Solstice Close, Midlothian, VA",
       "ts": "2026-12-16T22:49:17.356Z"
+    },
+    {
+      "leadId": "89464",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-16",
+      "address": "13639 Solstice Close, Midlothian, VA",
+      "ts": "2026-12-17T00:30:41.481Z"
     }
   ]
 }
