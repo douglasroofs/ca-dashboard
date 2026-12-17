@@ -23546,6 +23546,15 @@
       "date": "2026-12-17",
       "address": "42461 Mandolin St, Chantilly, VA",
       "ts": "2026-12-17T16:05:48.493Z"
+    },
+    {
+      "leadId": "89481",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-17",
+      "address": "1013 Lamont St NW, Washington, DC",
+      "ts": "2026-12-17T17:18:54.016Z"
     }
   ]
 }
