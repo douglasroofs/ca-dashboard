@@ -23663,6 +23663,15 @@
       "date": "2026-12-17",
       "address": "11801 Mill Rd, Glen Allen, VA",
       "ts": "2026-12-17T21:31:40.479Z"
+    },
+    {
+      "leadId": "89545",
+      "repName": "Harvey Shoemaker",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-17",
+      "address": "11464 Chickahominy Branch Dr, Glen Allen, VA",
+      "ts": "2026-12-17T21:37:52.390Z"
     }
   ]
 }
