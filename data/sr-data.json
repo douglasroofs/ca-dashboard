@@ -23645,6 +23645,15 @@
       "date": "2026-12-17",
       "address": "11904 Mill Cross Terr, Glen Allen, VA",
       "ts": "2026-12-17T20:28:51.567Z"
+    },
+    {
+      "leadId": "89530",
+      "repName": "Harvey Shoemaker",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-17",
+      "address": "11908 Mill Cross Terr, Glen Allen, VA",
+      "ts": "2026-12-17T20:30:54.120Z"
     }
   ]
 }
