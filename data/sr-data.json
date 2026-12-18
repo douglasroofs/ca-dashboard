@@ -23762,6 +23762,15 @@
       "date": "2026-12-18",
       "address": "5500 Ventnor Ln, Springfield, VA",
       "ts": "2026-12-18T19:09:33.212Z"
+    },
+    {
+      "leadId": "89689",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "5511 Kings Park Dr, Springfield, VA",
+      "ts": "2026-12-18T19:14:39.653Z"
     }
   ]
 }
