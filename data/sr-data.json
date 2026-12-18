@@ -23789,6 +23789,15 @@
       "date": "2026-12-18",
       "address": "8410 Tysons Trace Ct, Vienna, VA",
       "ts": "2026-12-18T19:18:03.753Z"
+    },
+    {
+      "leadId": "89695",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "5527 Kings Park Dr, Springfield, VA",
+      "ts": "2026-12-18T19:21:12.709Z"
     }
   ]
 }
