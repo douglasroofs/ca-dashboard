@@ -23852,6 +23852,15 @@
       "date": "2026-12-18",
       "address": "6305 Alberta St, Springfield, VA",
       "ts": "2026-12-18T20:32:04.730Z"
+    },
+    {
+      "leadId": "89726",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "7833 Brompton St, Springfield, VA",
+      "ts": "2026-12-18T20:40:26.423Z"
     }
   ]
 }
