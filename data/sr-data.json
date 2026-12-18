@@ -23933,6 +23933,15 @@
       "date": "2026-12-18",
       "address": "503 Ironington Rd, Richmond, VA",
       "ts": "2026-12-18T21:08:16.042Z"
+    },
+    {
+      "leadId": "89750",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "6236 Greeley Blvd, Springfield, VA",
+      "ts": "2026-12-18T21:09:08.806Z"
     }
   ]
 }
