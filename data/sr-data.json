@@ -23879,6 +23879,15 @@
       "date": "2026-12-18",
       "address": "6330 Alberta St, Springfield, VA",
       "ts": "2026-12-18T20:50:38.726Z"
+    },
+    {
+      "leadId": "89740",
+      "repName": "David Kerns",
+      "status": "NOT INTERRESTED",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "7907 Harwood Pl, Springfield, VA",
+      "ts": "2026-12-18T20:54:11.382Z"
     }
   ]
 }
