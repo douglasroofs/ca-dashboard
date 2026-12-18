@@ -23951,6 +23951,15 @@
       "date": "2026-12-18",
       "address": "7933 Jansen Dr, Springfield, VA",
       "ts": "2026-12-18T21:24:28.724Z"
+    },
+    {
+      "leadId": "89757",
+      "repName": "Harvey Shoemaker",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "604 Ironington Rd, Richmond, VA",
+      "ts": "2026-12-18T21:48:41.668Z"
     }
   ]
 }
