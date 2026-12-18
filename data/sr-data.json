@@ -23843,6 +23843,15 @@
       "date": "2026-12-18",
       "address": "1990 Hidden Fox Way, Vienna, VA",
       "ts": "2026-12-18T20:25:50.907Z"
+    },
+    {
+      "leadId": "89720",
+      "repName": "David Kerns",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-18",
+      "address": "6305 Alberta St, Springfield, VA",
+      "ts": "2026-12-18T20:32:04.730Z"
     }
   ]
 }
