@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-08",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -23735,6 +23735,15 @@
       "date": "2026-12-18",
       "address": "6735 Princess Anne Ln, Falls Church, VA",
       "ts": "2026-12-18T17:23:06.353Z"
+    },
+    {
+      "leadId": "87788",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-08",
+      "address": "6629 Kennedy Ln, Falls Church, VA",
+      "ts": "2026-12-18T17:27:22.718Z"
     }
   ]
 }
