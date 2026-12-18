@@ -23753,6 +23753,15 @@
       "date": "2026-12-18",
       "address": "8320 Brookfield Rd, Richmond, VA",
       "ts": "2026-12-18T19:02:02.951Z"
+    },
+    {
+      "leadId": "89685",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "5500 Ventnor Ln, Springfield, VA",
+      "ts": "2026-12-18T19:09:33.212Z"
     }
   ]
 }
