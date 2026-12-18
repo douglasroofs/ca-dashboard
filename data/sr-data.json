@@ -23897,6 +23897,15 @@
       "date": "2026-12-18",
       "address": "7933 Harwood Pl, Springfield, VA",
       "ts": "2026-12-18T20:58:57.441Z"
+    },
+    {
+      "leadId": "89742",
+      "repName": "David Kerns",
+      "status": "GO BACK",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "7934 Harwood Pl, Springfield, VA",
+      "ts": "2026-12-18T21:01:59.617Z"
     }
   ]
 }
