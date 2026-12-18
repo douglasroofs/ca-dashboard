@@ -23780,6 +23780,15 @@
       "date": "2026-12-18",
       "address": "5529 Kings Park Dr, Springfield, VA",
       "ts": "2026-12-18T19:16:02.702Z"
+    },
+    {
+      "leadId": "89693",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "8410 Tysons Trace Ct, Vienna, VA",
+      "ts": "2026-12-18T19:18:03.753Z"
     }
   ]
 }
