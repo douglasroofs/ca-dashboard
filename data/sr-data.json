@@ -23816,6 +23816,15 @@
       "date": "2026-12-18",
       "address": "6111 Bardu Ave, Springfield, VA",
       "ts": "2026-12-18T19:38:33.957Z"
+    },
+    {
+      "leadId": "89705",
+      "repName": "David Kerns",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-18",
+      "address": "6213 Tyner St, Springfield, VA",
+      "ts": "2026-12-18T19:42:47.787Z"
     }
   ]
 }
