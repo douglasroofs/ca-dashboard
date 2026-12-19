@@ -9,22 +9,22 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-18T14:37:52.965Z",
-    "total": 3592,
+    "updated": "2026-12-19T10:53:38.900Z",
+    "total": 3630,
     "reps": [
       {
         "rep": "Brendon Mccauley",
-        "doors": 647,
+        "doors": 673,
         "team": "RVA"
       },
       {
         "rep": "Jace Manoguerra",
-        "doors": 617,
+        "doors": 648,
         "team": "RVA"
       },
       {
         "rep": "James Miles",
-        "doors": 534,
+        "doors": 612,
         "team": "RVA"
       },
       {
@@ -34,18 +34,13 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Paolo Castillo",
-        "doors": 244,
+        "doors": 258,
         "team": "DC"
       },
       {
         "rep": "Jason Cresswell",
-        "doors": 207,
+        "doors": 248,
         "team": "DC"
-      },
-      {
-        "rep": "Diamond Beverly",
-        "doors": 182,
-        "team": "RVA"
       },
       {
         "rep": "Konnor Gubler",
@@ -54,17 +49,17 @@ const SNAPSHOTS = {
       },
       {
         "rep": "Lucas Morris",
-        "doors": 173,
+        "doors": 174,
         "team": "DC"
       },
       {
         "rep": "David Kerns",
-        "doors": 146,
+        "doors": 165,
         "team": "DC"
       },
       {
         "rep": "Mike Mccarthy",
-        "doors": 130,
+        "doors": 134,
         "team": "DC"
       },
       {
@@ -78,13 +73,13 @@ const SNAPSHOTS = {
         "team": "DC"
       },
       {
-        "rep": "Travis Kizzar",
-        "doors": 22,
+        "rep": "Harvey Shoemaker",
+        "doors": 27,
         "team": "RVA"
       },
       {
-        "rep": "Harvey Shoemaker",
-        "doors": 21,
+        "rep": "Travis Kizzar",
+        "doors": 22,
         "team": "RVA"
       },
       {
@@ -137,7 +132,6 @@ const SNAPSHOTS = {
       "lucas morris",
       "brett jenkins",
       "konnor gubler",
-      "diamond beverly",
       "quincy edwards",
       "jace manoguerra",
       "james miles",
@@ -168,7 +162,6 @@ const SNAPSHOTS = {
       "Lucas Morris",
       "Brett Jenkins",
       "Konnor Gubler",
-      "Diamond Beverly",
       "Quincy Edwards",
       "Jace Manoguerra",
       "James Miles",
