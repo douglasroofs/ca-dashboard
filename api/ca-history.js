@@ -10,7 +10,7 @@
 
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-19T10:53:27.912Z",
+    "updated": "2026-12-20T10:56:48.127Z",
     "year": 2026,
     "months": [
       0,
@@ -71,7 +71,7 @@ const SNAPSHOTS = {
           5,
           2,
           0,
-          4,
+          3,
           0,
           0,
           0,
@@ -79,7 +79,7 @@ const SNAPSHOTS = {
           0,
           0
         ],
-        "total": 15
+        "total": 14
       }
     ]
   },
