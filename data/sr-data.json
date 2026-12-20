@@ -24032,6 +24032,15 @@
       "date": "2026-12-20",
       "address": "2122 N Harrison St, Arlington, VA",
       "ts": "2026-12-20T17:46:22.522Z"
+    },
+    {
+      "leadId": "89874",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-20",
+      "address": "6721 Kennedy Ln, Falls Church, VA",
+      "ts": "2026-12-20T18:53:20.369Z"
     }
   ]
 }
