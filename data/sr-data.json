@@ -24050,6 +24050,15 @@
       "date": "2026-12-24",
       "address": "13603 Post Oak Ct, Chantilly, VA",
       "ts": "2026-12-24T03:31:57.320Z"
+    },
+    {
+      "leadId": "89876",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-24",
+      "address": "2869 Bending Birch Lane, Quinton, VA",
+      "ts": "2026-12-24T15:43:28.151Z"
     }
   ]
 }
