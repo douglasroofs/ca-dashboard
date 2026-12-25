@@ -24077,6 +24077,15 @@
       "date": "2026-12-25",
       "address": "13603 Post Oak Ct, Chantilly, VA",
       "ts": "2026-12-25T15:14:16.859Z"
+    },
+    {
+      "leadId": "89879",
+      "repName": "Michael McCarthy",
+      "status": "DRIVE-BY",
+      "isCA": false,
+      "date": "2026-12-25",
+      "address": "5428 22nd St N, Arlington, VA",
+      "ts": "2026-12-25T15:24:16.815Z"
     }
   ]
 }
