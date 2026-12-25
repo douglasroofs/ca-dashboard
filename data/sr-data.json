@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -24068,6 +24068,15 @@
       "date": "2026-12-24",
       "address": "7108 Summit Way, Watchung, NJ",
       "ts": "2026-12-24T20:04:22.915Z"
+    },
+    {
+      "leadId": "89878",
+      "repName": "Michael McCarthy",
+      "status": "DRIVE-BY",
+      "isCA": false,
+      "date": "2026-12-25",
+      "address": "13603 Post Oak Ct, Chantilly, VA",
+      "ts": "2026-12-25T15:14:16.859Z"
     }
   ]
 }
