@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -24086,6 +24086,15 @@
       "date": "2026-12-25",
       "address": "5428 22nd St N, Arlington, VA",
       "ts": "2026-12-25T15:24:16.815Z"
+    },
+    {
+      "leadId": "89880",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-28",
+      "address": "2615 Lafayette Avenue, Richmond, VA",
+      "ts": "2026-12-28T19:12:11.095Z"
     }
   ]
 }
