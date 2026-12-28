@@ -9,7 +9,7 @@
 // default: serve the office SNAPSHOT instantly. Daily task refreshes the snapshot via ?live=1.
 const SNAPSHOTS = {
   "herndon": {
-    "updated": "2026-12-27T11:55:16.475Z",
+    "updated": "2026-12-28T14:34:48.842Z",
     "total": 3743,
     "reps": [
       {
