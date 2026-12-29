@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -24104,6 +24104,15 @@
       "date": "2026-12-28",
       "address": "2615 Lafayette Avenue, Richmond, VA",
       "ts": "2026-12-28T19:15:53.680Z"
+    },
+    {
+      "leadId": "89881",
+      "repName": "Harvey Shoemaker",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-29",
+      "address": "9497 Harrowhill Ln, Burke, VA",
+      "ts": "2026-12-29T15:24:06.387Z"
     }
   ]
 }
