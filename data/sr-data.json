@@ -24113,6 +24113,15 @@
       "date": "2026-12-29",
       "address": "9497 Harrowhill Ln, Burke, VA",
       "ts": "2026-12-29T15:24:06.387Z"
+    },
+    {
+      "leadId": "89882",
+      "repName": "Harvey Shoemaker",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-29",
+      "address": "9495 Harrowhill Ln, Burke, VA",
+      "ts": "2026-12-29T15:24:19.395Z"
     }
   ]
 }
