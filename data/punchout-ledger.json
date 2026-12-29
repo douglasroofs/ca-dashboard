@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:34:54.872Z",
+  "updated": "2026-12-29T13:44:12.796Z",
   "resolved": [
     {
       "customer_id": "8489614",
@@ -430,12 +430,51 @@
       "company_crew": "Mike Mendez",
       "resolved": "2026-12-28",
       "days": 41
+    },
+    {
+      "job_id": "8679777",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-28",
+      "section": "warranty",
+      "customer": "Sie Soheili",
+      "rep": "Nick Seward",
+      "number": "2611-9408071-01",
+      "crew": null,
+      "company_crew": null,
+      "resolved": "2026-12-29",
+      "days": 34
+    },
+    {
+      "job_id": "8735293",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-28",
+      "section": "warranty",
+      "customer": "Elizabeth Severn",
+      "rep": "Nick Seward",
+      "number": "2612-9453836-01",
+      "crew": null,
+      "company_crew": null,
+      "resolved": "2026-12-29",
+      "days": 13
+    },
+    {
+      "job_id": "8736703",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
+      "section": "warranty",
+      "customer": "Naomi Yang",
+      "rep": "Nick Seward",
+      "number": "2612-9454976-01",
+      "crew": null,
+      "company_crew": null,
+      "resolved": "2026-12-29",
+      "days": 12
     }
   ],
   "jobs": {
     "7031757": {
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "punchout",
       "customer": "Bill Watts",
       "rep": "Isabelle Price",
@@ -445,7 +484,7 @@
     },
     "8383313": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "punchout",
       "customer": "Sari Diller",
       "rep": "Andrew Prickel",
@@ -455,7 +494,7 @@
     },
     "8402964": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "warranty",
       "customer": "Mary Ann Searby",
       "rep": "Nick Seward",
@@ -465,7 +504,7 @@
     },
     "8559871": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "punchout",
       "customer": "Johnson Hu",
       "rep": "Andrew Prickel",
@@ -475,7 +514,7 @@
     },
     "8646876": {
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "warranty",
       "customer": "James McBride",
       "rep": "Nick Seward",
@@ -483,19 +522,9 @@
       "crew": null,
       "company_crew": null
     },
-    "8679777": {
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-12-28",
-      "section": "warranty",
-      "customer": "Sie Soheili",
-      "rep": "Nick Seward",
-      "number": "2611-9408071-01",
-      "crew": null,
-      "company_crew": null
-    },
     "8682239": {
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "warranty",
       "customer": "Catherine Nocera",
       "rep": "Nick Seward",
@@ -505,7 +534,7 @@
     },
     "8682263": {
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "warranty",
       "customer": "Oezguer Gueler",
       "rep": "Nick Seward",
@@ -515,7 +544,7 @@
     },
     "8732277": {
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "warranty",
       "customer": "Dennis Matthews",
       "rep": "Nick Seward",
@@ -525,7 +554,7 @@
     },
     "8732396": {
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "warranty",
       "customer": "Onala Atala",
       "rep": "Andrew Prickel",
@@ -533,23 +562,43 @@
       "crew": null,
       "company_crew": null
     },
-    "8735293": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-28",
+    "8752806": {
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "warranty",
-      "customer": "Elizabeth Severn",
+      "customer": "Greg Gross",
       "rep": "Nick Seward",
-      "number": "2612-9453836-01",
+      "number": "2612-9471774-01",
       "crew": null,
       "company_crew": null
     },
-    "8736703": {
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
+    "8753068": {
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "section": "warranty",
+      "customer": "Cuong Nguyen",
+      "rep": "Nick Seward",
+      "number": "2612-6362215-03",
+      "crew": null,
+      "company_crew": null
+    },
+    "8753091": {
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "section": "warranty",
       "customer": "Naomi Yang",
       "rep": "Nick Seward",
-      "number": "2612-9454976-01",
+      "number": "2612-9454976-02",
+      "crew": null,
+      "company_crew": null
+    },
+    "8753201": {
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "section": "warranty",
+      "customer": "Jim Darcy",
+      "rep": "Nick Seward",
+      "number": "2612-9472056-01",
       "crew": null,
       "company_crew": null
     }
