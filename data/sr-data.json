@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "leadId": "comp-ca-0",
@@ -24167,6 +24167,15 @@
       "date": "2026-12-29",
       "address": "15406 Eagle Tavern Ln, Centreville, VA",
       "ts": "2026-12-29T21:44:28.563Z"
+    },
+    {
+      "leadId": "89995",
+      "repName": "Christian Brown",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-30",
+      "address": "8379 Cardova Road, Richmond, VA",
+      "ts": "2026-12-30T00:00:50.435Z"
     }
   ]
 }
