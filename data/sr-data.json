@@ -24311,6 +24311,15 @@
       "date": "2026-12-30",
       "address": "556 Diane Lane, Richmond, VA",
       "ts": "2026-12-30T19:08:32.436Z"
+    },
+    {
+      "leadId": "90117",
+      "repName": "Christian Brown",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2026-12-30",
+      "address": "8302 Flinthill Drive, Richmond, VA",
+      "ts": "2026-12-30T19:24:29.759Z"
     }
   ]
 }
