@@ -24185,6 +24185,15 @@
       "date": "2026-12-30",
       "address": "575 Diane Lane, Richmond, VA",
       "ts": "2026-12-30T15:07:35.764Z"
+    },
+    {
+      "leadId": "90017",
+      "repName": "Christian Brown",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-30",
+      "address": "621 Clauson Road, Richmond, VA",
+      "ts": "2026-12-30T16:28:37.030Z"
     }
   ]
 }
