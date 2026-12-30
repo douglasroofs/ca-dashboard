@@ -24239,6 +24239,15 @@
       "date": "2026-12-30",
       "address": "241 Ashbury Hills Drive, Richmond, VA",
       "ts": "2026-12-30T17:09:15.514Z"
+    },
+    {
+      "leadId": "90052",
+      "repName": "Christian Brown",
+      "status": "NO ANSWER",
+      "isCA": false,
+      "date": "2026-12-30",
+      "address": "233 Ashbury Hills Drive, Richmond, VA",
+      "ts": "2026-12-30T17:09:18.904Z"
     }
   ]
 }
