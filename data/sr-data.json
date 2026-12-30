@@ -24320,6 +24320,15 @@
       "date": "2026-12-30",
       "address": "8302 Flinthill Drive, Richmond, VA",
       "ts": "2026-12-30T19:24:29.759Z"
+    },
+    {
+      "leadId": "90120",
+      "repName": "Andrew Funk",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2026-12-30",
+      "address": "6095 Oday Dr, Centreville, VA",
+      "ts": "2026-12-30T20:06:40.259Z"
     }
   ]
 }
