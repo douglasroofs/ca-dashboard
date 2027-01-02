@@ -9,6 +9,15 @@
       "date": "2027-01-02",
       "address": "1806 N Inglewood St, Arlington, VA",
       "ts": "2027-01-02T00:57:41.004Z"
+    },
+    {
+      "leadId": "90210",
+      "repName": "Andrew Funk",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2027-01-02",
+      "address": "7839 Belleflower Dr, Springfield, VA",
+      "ts": "2027-01-02T16:45:27.442Z"
     }
   ]
 }
