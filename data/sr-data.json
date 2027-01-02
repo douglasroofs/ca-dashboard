@@ -45,6 +45,15 @@
       "date": "2027-01-02",
       "address": "",
       "ts": "2027-01-02T18:49:38.617Z"
+    },
+    {
+      "leadId": "90227",
+      "repName": "Michael McCarthy",
+      "status": "SGCA",
+      "isCA": true,
+      "date": "2027-01-02",
+      "address": "7205 Sipes Ln, Annandale, VA",
+      "ts": "2027-01-02T19:07:51.907Z"
     }
   ]
 }
