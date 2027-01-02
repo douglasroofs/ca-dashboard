@@ -36,6 +36,15 @@
       "date": "2027-01-02",
       "address": "1806 N Inglewood St, Arlington, VA",
       "ts": "2027-01-02T17:37:58.437Z"
+    },
+    {
+      "leadId": "90227",
+      "repName": "Michael McCarthy",
+      "status": "INSPECTED",
+      "isCA": false,
+      "date": "2027-01-02",
+      "address": "",
+      "ts": "2027-01-02T18:49:38.617Z"
     }
   ]
 }
